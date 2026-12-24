@@ -20,7 +20,7 @@ Wśród świadków byli mistrz rybacki Lycot, Jan z Frankenfortu, który zarzą
 
 ### Zamek dolicza
 
-Cztery lata później okazało się, że ziemi jest mniej, niż zapisano. Brakowało trzech i pół łanu. Zamek też na tym tracił, bo co roku przepadał mu czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1352 roku okazało się, że ziemi jest mniej, niż zapisano. Brakowało trzech i pół łanu. Zamek też na tym tracił, bo co roku przepadał mu czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 5 kwietnia 1352 roku, w Wielki Czwartek, komtur Ludolf Hake dał wsi w zamian osobne pole. Zaczynało się tam, gdzie stykają się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/). Dalej granica szła do drogi, „którą chodzi się do miasta Chojnice”, potem blisko niej aż do ziemi [Kiełpina](https://adamzorib.github.io/kielpin/), a stamtąd wzdłuż Czarnoszyc z powrotem. Z polem wieś dostała na zawsze las, wodę i pastwisko. Komtur napisał też, po co to robi: chciał, żeby zamek dostawał ze wsi pełny czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -96,7 +96,7 @@ U góry list z Chełmna z rysopisem, u dołu list z Gniewu. [17](https://ww
 
 ### Nauczyciele
 
-Wieś miała już wtedy ewangelicką szkołę. W 1838 roku na stałe mianowano nauczyciela Carla Dobrinta, a w 1843 roku Carla Schulza. [15](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=460) [16](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=302)
+W 1838 roku wieś miała już ewangelicką szkołę. Na stałe mianowano wtedy nauczyciela Carla Dobrinta, a w 1843 roku Carla Schulza. [15](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=460) [16](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=302)
 
 ### Zające w aptece
 
@@ -411,7 +411,7 @@ Najpewniej pole, które wieś dostała w 1352 roku. W 1899 roku był tu osob
 
 ### Ględowo (Lichtenhagen)
 
-W 1609 roku także te chłopi musieli mleć u Bonina. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W 1609 roku także tutejsi chłopi musieli mleć u Bonina. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Jęczniki (Groß Jenznick)
 
