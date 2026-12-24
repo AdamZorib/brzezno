@@ -22,7 +22,7 @@ Wśród świadków byli mistrz rybacki Lycot, Jan z Frankenfortu, który zarzą
 
 Cztery lata później okazało się, że ziemi jest mniej, niż zapisano. Brakowało trzech i pół łanu. Zamek też na tym tracił, bo co roku przepadał mu czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-5 kwietnia 1352 roku, w Wielki Czwartek, komtur Ludolf Hake dał wsi w zamian osobne pole. Zaczynało się tam, gdzie stykają się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i Czarnoszyc. Dalej granica szła do drogi, „którą chodzi się do miasta Chojnice”, potem blisko niej aż do ziemi [Kiełpina](https://adamzorib.github.io/kielpin/), a stamtąd wzdłuż Czarnoszyc z powrotem. Z polem wieś dostała na zawsze las, wodę i pastwisko. Komtur napisał też, po co to robi: chciał, żeby zamek dostawał ze wsi pełny czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+5 kwietnia 1352 roku, w Wielki Czwartek, komtur Ludolf Hake dał wsi w zamian osobne pole. Zaczynało się tam, gdzie stykają się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/). Dalej granica szła do drogi, „którą chodzi się do miasta Chojnice”, potem blisko niej aż do ziemi [Kiełpina](https://adamzorib.github.io/kielpin/), a stamtąd wzdłuż Czarnoszyc z powrotem. Z polem wieś dostała na zawsze las, wodę i pastwisko. Komtur napisał też, po co to robi: chciał, żeby zamek dostawał ze wsi pełny czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 To daleko, ponad pięć kilometrów od Brzeźna. Właśnie między tymi trzema wsiami leżał później Ottoshof. Jeszcze w 1905 roku liczono go do Brzeźna, choć od wsi oddzielały go pola Rychnów. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Najpewniej to ten sam kawałek ziemi, ponad pięćset lat później.
 
@@ -429,7 +429,7 @@ Sąsiednia wieś, w latach 1920–1939 po polskiej stronie. [54](http://maps.ma
 
 Tu dochodził nowy tor z 1926 roku. [55](https://archive.org/details/zeitungdesverein1926unse)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od stacji do dawnego cmentarza
 
