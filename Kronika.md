@@ -194,7 +194,7 @@ W czerwcu 1925 roku szukał tu pracy czeladnik ślusarski, dopiero co wydalony
 
 ### Szkoła zmienia wyznanie
 
-Czterdzieści lat wcześniej szkoła była ewangelicka. W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwóch nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+W 1887 roku szkoła była ewangelicka. W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwóch nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ### Wiadomości z granicy
 
