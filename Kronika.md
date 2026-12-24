@@ -1,0 +1,703 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Trzy i pół łanu za mało
+
+Brzeźno leży między Człuchowem a Chojnicami, przy linii kolejowej. Do 1945 roku nazywało się Deutsch Briesen. Wcześniej pisano też „Briesen, Königlich”, czyli królewskie. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W tym samym powiecie było bowiem drugie Brzeźno, szlacheckie. Leży dziś w gminie Lipnica i ma własną historię. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+### Sołtys Kunrad
+
+29 lutego 1348 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Johannes de Barkenfelde wydał dokument dla „wiernego sołtysa Kunrada z Presina”. Dał mu 55 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan). Pięć było wolnych, dla sołtysa. Od pozostałych gospodarze mieli płacić po czternaście [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec) i dwie kury rocznie. Mieli też pomagać przy budowie nowych umocnień i naprawie starych. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Cztery łany komtur oddał Kościołowi, „na ratunek wszystkich wiernych”. Miał z nich żyć ksiądz, i to mieszkający na miejscu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Wśród świadków byli mistrz rybacki Lycot, Jan z Frankenfortu, który zarządzał robotami w kamieniu, i sędzia Dobislaus. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W starszych książkach dokument ma datę 1344. To błąd: ktoś źle odczytał niewyraźną cyfrę. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [3](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+![Dokument sołtysa Kunrada](assets/dokument1348.webp)
+
+55 łanów dla wsi i cztery dla kościoła. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Zamek dolicza
+
+Cztery lata później okazało się, że ziemi jest mniej, niż zapisano. Brakowało trzech i pół łanu. Zamek też na tym tracił, bo co roku przepadał mu czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+5 kwietnia 1352 roku, w Wielki Czwartek, komtur Ludolf Hake dał wsi w zamian osobne pole. Zaczynało się tam, gdzie stykają się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i Czarnoszyc. Dalej granica szła do drogi, „którą chodzi się do miasta Chojnice”, potem blisko niej aż do ziemi [Kiełpina](https://adamzorib.github.io/kielpin/), a stamtąd wzdłuż Czarnoszyc z powrotem. Z polem wieś dostała na zawsze las, wodę i pastwisko. Komtur napisał też, po co to robi: chciał, żeby zamek dostawał ze wsi pełny czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+To daleko, ponad pięć kilometrów od Brzeźna. Właśnie między tymi trzema wsiami leżał później Ottoshof. Jeszcze w 1905 roku liczono go do Brzeźna, choć od wsi oddzielały go pola Rychnów. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Najpewniej to ten sam kawałek ziemi, ponad pięćset lat później.
+
+![Pole w zamian za brakujące łany](assets/pole1352.webp)
+
+Dwa fragmenty z sąsiednich stron. W dolnym fragmencie, w siódmym wierszu, granica idzie do drogi, „którą chodzi się do miasta Chojnice”. Druk z 1921 roku. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+## 1454–1772 · Kwatera króla Szwecji
+
+### Kazania po luterańsku
+
+W 1570 roku starosta oddał kościół w Brzeźnie, razem z kilkoma innymi, luterańskiemu kaznodziei z Człuchowa. Kazania głosił tu i w [Jęcznikach](https://adamzorib.github.io/jeczniki/) Joachim Manzeke. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W tym samym czasie spisano w Brzeźnie 51 łanów, karczmę, jednego rzemieślnika i jednego zagrodnika. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up)
+
+### Tylko w jednym młynie
+
+Nad jeziorem Mankowo koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/) woda przerwała groblę. Młyn prawie trzy lata leżał w gruzach. W 1609 roku [starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) pozwolił młynarzowi Janowi Boninowi postawić go od nowa. Żeby młynarz miał z czego płacić, chłopi z Brzeźna i trzech innych wsi musieli mleć tutaj albo w jego drugim młynie w Wierzchowie i „nigdzie indziej”. Gdzie, wybierał młynarz. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+W 1622 roku do młyna Bonina należały już tylko Brzeźno i Jęczniki. Młynarz miał oprócz czynszu żywić psy myśliwskie starosty i tuczyć mu wieprze. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Zima króla
+
+Pod koniec 1656 roku trwała wojna ze Szwecją. W Chojnicach stał Stefan Czarniecki z jazdą. O trzeciej nad ranem szwedzki pułkownik Ascheberg podpalił jedną z wsi w okolicy, w której spał polski pułk. Nazwy wsi książka nie podaje. Czarniecki odszedł za Wisłę. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100)
+
+Wtedy do Brzeźna przyjechał król Szwecji, Karol X Gustaw. Stąd kierował oblężeniem Chojnic, aż miasto się poddało. Tak opisuje to niemiecka książka z 1867 roku. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100) Druga, z 1936 roku, dodaje, że król miał tu zimową kwaterę, a jego wojsko „wyssało kraj do cna”. Potem przyszła zaraza. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465) Oba opisy są późne. Starsza książka pisze tylko „Briesen w powiecie człuchowskim”, a były dwa. Druga podaje wprost „Deutsch Briesen”, i to ono leży tuż pod Chojnicami. Szwedzkiego źródła z tamtych lat nie szukaliśmy.
+
+![„Osobiście do Briesen”](assets/szwedzi1657.webp)
+
+Wojna ze Szwedami w książce z 1867 roku. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100)
+
+W 1907 roku historyk Konstanty Kościński zapisał, że w Brzeźnie są trzy szańce, czyli stare ziemne umocnienia. Jeden na polu Teschkego, dwa przy drodze do Jęcznik. Pisał, że „nie z pogańskich, ani też krzyżackich, lecz z szwedzkich pochodzą czasów”. [3](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy sypali je ludzie króla, nie wiemy.
+
+### Jedna Warszawa to dwa Gdański
+
+W 1662 roku pani na zamku potwierdziła dawne zwyczaje sołtysów ze starostwa. Raz w roku jeden z nich jechał dla zamku do Gdańska, Torunia albo Poznania. Na sejm do Warszawy musieli wspólnie dać pół wozu i cztery konie. Jechało się na koszt zamku. „Jedna podróż do Warszawy liczy się za dwie do Gdańska”. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465) Brzeźno należało do starostwa, więc zwyczaj obejmował najpewniej i tutejszych sołtysów.
+
+### Czterech z osiemnastu
+
+W 1664 roku urzędnicy króla opisali wieś. „Bywało w tej wsi [gburow](https://adamzorib.github.io/czarne/slownik.html#gbur) 18”. Teraz było czterech. W opuszczonych chałupach siedzieli dwaj ogrodnicy, czyli ludzie bez własnego gospodarstwa. Z dwóch karczem jedna „cale spustoszała”, drugą dopiero co naprawiono. Dwaj sołtysi powinni dawać dziewięć korców owsa, a dawali pięć. Kościół stał pusty. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Bywało w tej wsi gburow 18”](assets/lustracja1664.webp)
+
+Opis wsi po wojnie, dwa fragmenty z sąsiednich stron. Druk z 1938 roku. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Kościół był drewniany, z gliną między belkami. Kilkanaście lat wcześniej obejrzał go wysłannik arcybiskupa. Był to kościół katolicki, ale jego majątkiem opiekowali się dwaj luteranie, Hertmanus Berent i Paulus Bortman. Luteranin uczył też dzieci. Jego wysłannik kazał usunąć. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+## 1772–1871 · Parobek, który nie wracał
+
+### Sto osób
+
+W 1773 roku mieszkało tu 108 osób, w 1818 roku 96. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) Mapa z około 1800 roku pokazuje wieś na skrzyżowaniu dróg. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Drukowany spis z 1789 roku nazywa ją „szlachecką”. To pomyłka, bo ta sama książka wymienia ją dalej wśród wsi królewskich. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165) [13](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=90)
+
+![Briesen na skrzyżowaniu dróg](assets/mapa17961802.webp)
+
+Mapa Schröttera. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Koniec świętego Wawrzyńca
+
+W 1818 roku na rozkaz władz rozebrano kościół świętego Wawrzyńca. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Dziesięć lat później rozwiązano gminę kościelną. Jej pieniądze, 520 talarów, przeszły do Debrzna. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Następny kościół stanął we wsi dopiero po 166 latach.
+
+### „Bo udawał niemego”
+
+We wrześniu 1838 roku w Chełmnie zatrzymano parobka Davida Redmanna z Brzeźna. Nie miał papierów. Drugi powód zapisano wprost: „bo udawał niemego”. Odesłano go do domu. Miesiąc później do Brzeźna wciąż nie dotarł. [17](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=763)
+
+Wysłano więc za nim list. Miał 25 lat, około 167 centymetrów wzrostu, czarne włosy i niebieskie oczy. Szedł w czarnej sukiennej kurtce, białych lnianych spodniach i starym filcowym kapeluszu. [17](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=763)
+
+Minęło ponad sześć lat. 7 stycznia 1845 roku znów odesłano go do domu, tym razem z Gniewu. Na drogę dostał trzy dni. Po miesiącu urząd napisał, że Redmanna nie ma i że pewnie „tak jak dawniej” się włóczy. [18](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=128)
+
+![Dwa listy za tym samym człowiekiem](assets/redmann18381845.webp)
+
+U góry list z Chełmna z rysopisem, u dołu list z Gniewu. [17](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=763) [18](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=128)
+
+### Nauczyciele
+
+Wieś miała już wtedy ewangelicką szkołę. W 1838 roku na stałe mianowano nauczyciela Carla Dobrinta, a w 1843 roku Carla Schulza. [15](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=460) [16](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=302)
+
+### Zające w aptece
+
+Na listopad 1840 roku zapowiedziano licytację prawa do polowania na polach ośmiu wsi, także Brzeźna. Miała się odbyć o drugiej po południu w aptece w Człuchowie. Ogłoszenie potem wycofano. [19](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=771)
+
+### Dwaj doktorzy
+
+Jesienią 1857 roku urodzili się w Brzeźnie dwaj chłopcy. August Biederstedt 24 września, Albert Trabandt 25 listopada. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) [32](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444) Obaj poszli do gimnazjum w Chojnicach i na uniwersytet w Greifswaldzie. Obaj zrobili doktorat. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) [33](https://www.digitale-sammlungen.de/de/view/bsb11491845?page=41)
+
+August opisał człowieka, który miał narządy po odwrotnej stronie ciała. Został lekarzem w Satow w Meklemburgii. Umarł w 1897 roku, miał 39 lat. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) [31](https://www.digitale-sammlungen.de/de/view/bsb12068270?page=223) Albert zajął się dawnymi łacińskimi mowami i osiemnaście lat uczył w gimnazjum w Grudziądzu. Zmarł 18 kwietnia 1903 roku, po sześciu tygodniach choroby. W pierwszym dniu lekcji szkoła odprowadziła go na cmentarz. [33](https://www.digitale-sammlungen.de/de/view/bsb11491845?page=41) [32](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444)
+
+W całej wsi mieszkało wtedy około 250 osób. [22](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Czy chłopcy się przyjaźnili, nie wiemy.
+
+### Sierżant Bartmann
+
+W sierpniu 1870 roku zginął na wojnie z Francją sierżant Wilhelm August Bartmann z Brzeźna. Rannych z tej samej listy przewieziono do szpitala w Wörth. Najpewniej padł więc w bitwie pod tym miasteczkiem, 6 sierpnia. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604692)
+
+## 1871–1918 · Pociąg staje w Brzeźnie
+
+### Jeden nauczyciel
+
+W 1887 roku Gustav Spielmann uczył 61 dzieci w jednej klasie. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) Wielu mieszkańców okolicy wyjeżdżało wtedy latem do pracy w głębi Niemiec. Przy Brzeźnie badacz tych wyjazdów wpisał w 1890 roku kreskę: nikt. [27](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
+
+### Gdyby wieś odłączono
+
+Katolicy z Brzeźna wciąż należeli do Debrzna. Mieli tam trzy niemieckie mile, czyli ponad dwadzieścia kilometrów. Do Chojnic było niecałe sześć. Poprosili więc o zmianę i od 1 lipca 1889 roku należeli do Chojnic. Razem z nimi przeszła tam ziemia po kościele, którego nie było od siedemdziesięciu lat. Pieniądze zostały w Debrznie. Dekret zastrzegał: jeśli kiedyś wieś odłączy się od Chojnic, ziemia wróci do Brzeźna. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339)
+
+![Ziemia po kościele, którego nie ma](assets/dekret1889.webp)
+
+Dekret w dzienniku urzędowym. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339)
+
+### Cudza nazwa
+
+Pociągi z Człuchowa do Chojnic mijały wieś bez zatrzymywania. W marcu 1894 roku kolej obiecała przystanek, jeśli wieś da ziemię za darmo. Zebranie się zgodziło. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_060_246740) W maju okazało się, że w tym roku nie ma na to pieniędzy. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_106_246878)
+
+1 października 1895 roku pociąg wreszcie stanął. Tylko że przystanek nazwano Niesewanz, tak jak sąsiedni [Nieżywięć](https://adamzorib.github.io/niezywiec/). [37](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) Brzeźno poprosiło dyrekcję kolei w Gdańsku o zmianę nazwy. Przystanek stoi przecież na jego ziemi, a wieś oddała ją bezpłatnie. Minister kolei się zgodził. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.294.26564897/page/n1/mode/1up) Od 1 maja 1896 roku nazywał się „Dt. Briesen”. [39](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
+
+![Cudza nazwa](assets/stacja18951896.webp)
+
+U góry gazeta o prośbie wsi, u dołu urzędowa zmiana nazwy przystanku. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.294.26564897/page/n1/mode/1up) [39](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
+
+Kolej przydawała się od razu. W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do załadunku. [43](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) Wdowa Auguste Gast sprzedawała 113 hektarów i w ogłoszeniu podkreśliła, że przystanek jest tuż przy wsi. Chciała 78 000 marek, dostała 70 200. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497)
+
+### Wapno na groch
+
+Kółko rolnicze prowadził Albert Biederstedt, ojciec doktora Augusta. Zimą 1894 roku opowiadał na zebraniu, jak wapno pomaga na groch i koniczynę. Na zebraniu był też [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) i sam mówił o nowych podatkach. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_299_247900) [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) Trzy lata później Biederstedt dostał nagrodę za krowy. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
+
+### Pies szczeka w nocy
+
+W lutym 1897 roku gospodarz B. usłyszał w nocy, że pies długo szczeka. Myślał, że to złodzieje. Wyszedł na podwórze, potem na drogę. Nikogo nie było. Kiedy wracał, przy bramie stał jakiś człowiek. Gospodarz podszedł, żeby zobaczyć, kto to, i wtedy padł strzał. Trafił go w lewe przedramię. Kto strzelał, nie ustalono. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_040_264015) Miesiąc później ścigano za usiłowanie zabójstwa dwudziestosześcioletniego syna innego gospodarza ze wsi. Możliwe, że chodziło o tę samą sprawę. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064)
+
+### Kobieta z dzbankiem
+
+7 sierpnia 1899 roku kobieta z Brzeźna wracała z Chojnic. Spóźniła się. Pociąg już ruszał, kolejarze i ludzie na peronie krzyczeli, a ona jednym susem wskoczyła na stopień. Na lewej ręce niosła wielki dzbanek. Ktoś ją ściągnął, żeby nie uderzyła o słup latarni, i wpadła między szyny. Nad nią przejeżdżały wagony. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
+
+Próbowała się wyczołgać, ale gdy udało jej się wstać, pociągu już nie było. Była cała. „Nawet dzbanek, który przez cały czas mocno przyciskała do siebie, był cały”. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
+
+![„Nawet dzbanek był cały”](assets/dzbanek1899.webp)
+
+Koniec jednej szpalty i początek następnej. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
+
+### Większa wieś chodzi do mniejszej
+
+W 1890 roku głosowało się w Brzeźnie, które miało 302 mieszkańców. Musieli tu przychodzić ludzie z dwa razy większego Nieżywięcia. W proteście wyborczym zapytano, dlaczego nie odwrotnie. [49](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) Po wyborach z jesieni 1898 roku skargę powtórzono. Do Brzeźna przydzielono wtedy też Rychnowy, jeszcze większe. Skarżący twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [50](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+### Świadek ma piętnaście lat
+
+W marcu 1900 roku zamordowano w Chojnicach gimnazjalistę Ernsta Wintera, syna budowniczego z [Przechlewa](https://adamzorib.github.io/przechlewo/#szyby). Antysemici rozpuścili kłamstwo, że zabili go Żydzi. Doszło do zamieszek. [74](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) W lutym 1901 roku sądzono Moritza Lewy’ego. Nie o morderstwo, lecz o to, że pod przysięgą powiedział, że Wintera nie znał. [51](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248)
+
+Zeznawał też piętnastoletni uczeń z Brzeźna, Erich Bennewitz. Mieszkał na stancji w tym samym domu co Winter. Lewy’ego znał, bo ten raz przyjechał do jego ojca w sprawie bydła. „Kupił?” „Nie, nic nie kupił”. Chłopiec twierdził, że widział obu razem w drzwiach. [51](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248) To zeznanie z miasta, w którym szczuto na Żydów. Sąd skazał jednak Lewy’ego za krzywoprzysięstwo. Proces i wyrok budziły ostry spór, bo takie zeznania niczego nie dowodziły. W sprawie samego zabójstwa śledztwo nie potwierdziło podejrzeń wobec rodziny Lewych. Mordercy nigdy nie wykryto. [74](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
+
+### Język polski
+
+W 1905 roku 22 mieszkańców podało, że mówi po polsku. Pięć lat później było ich już 112 z 353, sami katolicy. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Skąd ta zmiana, spis nie wyjaśnia. Może przyjechali robotnicy, a może inaczej zadano pytanie.
+
+### Zderzenie
+
+W środę 3 lutego 1915 roku, w czasie pierwszej wojny światowej, przy stacji stał pociąg. Wieczorem najechał na niego drugi. Zginęło siedmiu ludzi, trzynastu było rannych. Padło szesnaście koni. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_032_168905) Pięć dni później przez Chojnice szedł ogromny pogrzeb zabitych żołnierzy. Mówili pastor i katolicki katecheta. [53](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_036_168910)
+
+## 1918–1945 · Ostatnia stacja przed granicą
+
+### Osiem kilometrów bez przystanku
+
+W 1920 roku Chojnice znalazły się w Polsce, a Brzeźno zostało w Niemczech. Granica przebiegła tuż za wsią. Tutejszy przystanek był ostatni po niemieckiej stronie. [70](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim)) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+1 maja 1926 roku otwarto nowy odcinek toru. Zaraz za stacją zawracał szerokim łukiem wokół wsi i szedł na południe, do dworca w Wierzchowie. Miał osiem kilometrów, a kolej uprzedziła, że żadnej stacji po drodze nie będzie. [55](https://archive.org/details/zeitungdesverein1926unse) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Dzięki niemu pociągi mogły omijać Chojnice. [56](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
+
+![Tor, który skręca przed granicą](assets/mapa1935.webp)
+
+Mapa z 1935 roku. Granica biegnie wzdłuż prawej krawędzi, ze słupami od D.120 do D.131. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Po zebraniu
+
+W czerwcu 1925 roku szukał tu pracy czeladnik ślusarski, dopiero co wydalony z Polski. Znalazł ją u gospodarza na skraju Rychnów. W sobotę przyszedł do Brzeźna na zebranie związku dawnych żołnierzy i chciał się zapisać. Odmówiono mu. Około dziesiątej wieczorem ruszył do domu z dziewczyną. Szedł za nimi przebrany pomocnik z obory miejscowego majątku. Powalił ślusarza kijem. Rano znaleziono go w życie. Umierał. Od wydalenia minęły trzy dni. Sprawca się przyznał, a gazeta podała, że powodem była zazdrość. [57](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71066043) Jak nazywał się zabity, nie podała.
+
+### Szkoła zmienia wyznanie
+
+Czterdzieści lat wcześniej szkoła była ewangelicka. W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwoje nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+### Wiadomości z granicy
+
+W sierpniu 1932 roku sąd w Berlinie skazał robotnika Johanna Schirka z Brzeźna na cztery lata ciężkiego więzienia. Miał przez długi czas przekazywać polskiemu agentowi tajne „wiadomości o stosunkach na granicy”. [59](https://www.digitale-sammlungen.de/de/view/bsb00011779?page=796) Gazeta nie podaje powiatu. Chodzi najpewniej o tę wieś, bo leżała przy samej granicy.
+
+![„Wiadomości o stosunkach na granicy”](assets/szpieg1932.webp)
+
+Notatka z bawarskiej gazety. [59](https://www.digitale-sammlungen.de/de/view/bsb00011779?page=796)
+
+### Straż jedzie do sąsiadów
+
+We wrześniu 1936 roku paliło się gospodarstwo po polskiej stronie, niedaleko granicy. Pomogli także strażacy z Brzeźna. Dom ocalał, chociaż brakowało wody. [60](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990) [61](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74353264)
+
+### Rok 1945
+
+Sąsiednie Rychnowy Armia Czerwona zajęła 26 lutego 1945 roku. [73](https://adamzorib.github.io/rychnowy/) O samym Brzeźnie nie znaleźliśmy żadnej relacji. Jeśli ktoś ją ma, prosimy o wiadomość.
+
+## Od 1945 · „A teraz wszystko się odwróciło”
+
+### Trzydzieści siedem rodzin
+
+We wrześniu 1947 roku mieszkały tu 34 rodziny polskie i trzy ukraińskie. [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Kilka tygodni wcześniej ogłoszono urzędowo nazwę Brzeźno. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) W 1952 roku chłopi założyli spółdzielnię produkcyjną, czyli wspólne gospodarstwo. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66997) W 1970 roku rolnicy prosili, żeby znów otworzyć punkt skupu mleka. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70602)
+
+### Kościół po 166 latach
+
+20 maja 1984 roku poświęcono nowy kościół z kamienia i betonu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) Poprzedni rozebrano w 1818 roku.
+
+### Droga z bombą
+
+Przez dziesiątki lat rolnicy z Brzeźna i Rychnów jeździli polną drogą po niemieckiej bombie lotniczej. W maju 2004 roku zabrali ją saperzy. Policja mówiła, że mogła być widoczna już od kilku lat. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+### Chleb z Chojnic
+
+W kwietniu 2005 roku wieś miała dwa zmartwienia. Pierwsze to rachunki za ścieki, ponad dziesięć złotych za metr sześcienny. Drugie to samochód z Chojnic, z którego chleb był o kilkadziesiąt groszy tańszy niż w sklepie. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
+
+### Krzyż
+
+Na południowym skraju wsi, wśród pól, jest dawny niemiecki cmentarz. W 1992 roku naliczono tam 98 mogił, czternaście lip i dwanaście kasztanowców. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+We wrześniu 2006 roku stanął na nim krzyż. Zapłacili za niego mieszkańcy. Proboszcz Franciszek Sowiźrał przypomniał, że odprawił tu nabożeństwo już w 1985 roku. Wytykano mu wtedy, że modli się za tych, którzy mordowali Polaków. „A teraz wszystko się odwróciło”, powiedział. Ci, którzy wtedy nie chcieli pojednania, „pierwsi spojrzeli na Zachód”. Dodał, że modlitwa za zmarłych nie oznacza poparcia dla zła. Parafia nie chciała jednak przejąć cmentarza. Nie miała na to pieniędzy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+Na zdjęciach z listopada 2026 roku widać między drzewami nagrobek Berthy Günther z domu Sieratzki, urodzonej w 1868 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+### Prosto do Chojnic
+
+Pociągi znów jeżdżą prosto do Chojnic. Przystanek nazywa się teraz Brzeźno Człuchowskie. W 2022 roku wsiadało tu i wysiadało najwyżej dziewięć osób dziennie. [71](https://pl.wikipedia.org/wiki/Brze%C5%BAno_Cz%C5%82uchowskie) Na zdjęciu z marca 2026 roku peron jest pusty. [72](https://commons.wikimedia.org/wiki/File:BrzeznoCzluchowskieTrainStop.jpg) We wsi mieszkają 283 osoby. [70](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim))
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**29 II 1348** — Dokument dla sołtysa Kunrada, 55 łanów. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**5 IV 1352** — Wieś dostaje pole za brakujące trzy i pół łanu. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1570** — Spis: 51 łanów, karczma, kościół. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up)
+
+**20 V 1609** — Zboże wolno mleć tylko w młynie Mankowo albo w Wierzchowie. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**20 III 1622** — Młynarz ma żywić psy starosty. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1652–1653** — Kościoła pilnują dwaj luteranie. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+**1656/1657** — Król Szwecji kieruje stąd oblężeniem Chojnic. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100)
+
+**1662** — Zwyczaje sołtysów: Warszawa liczy się za dwa Gdański. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465)
+
+**1664** — Zostało czterech gospodarzy z osiemnastu. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**1773** — 108 mieszkańców. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+**1818** — Rozebrano kościół. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+**23 X 1838** — Pierwszy list za Davidem Redmannem. [17](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=763)
+
+**9 II 1845** — Drugi list. Redmann znów nie dotarł. [18](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=128)
+
+**24 IX 1857** — Rodzi się August Biederstedt, lekarz. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30)
+
+**25 XI 1857** — Rodzi się Albert Trabandt, filolog. [32](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444)
+
+**VIII 1870** — Na wojnie z Francją ginie sierżant Bartmann. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604692)
+
+**1887** — 61 uczniów i jeden nauczyciel. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
+
+**28 VIII 1889** — Gazeta urzędowa: katolicy przechodzą z Debrzna do Chojnic. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339)
+
+**1 X 1895** — Pierwszy pociąg staje na przystanku „Niesewanz”. [37](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649)
+
+**1 V 1896** — Przystanek nazywa się „Dt. Briesen”. [39](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
+
+**II 1897** — Strzał przy bramie. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_040_264015)
+
+**7 VIII 1899** — Kobieta i dzbanek pod pociągiem. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
+
+**1 XII 1910** — Spis: 112 z 353 mieszkańców mówi po polsku. [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+
+**3 II 1915** — Zderzenie pociągów, siedmiu zabitych. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_032_168905)
+
+**1920** — Granica z Polską tuż za wsią. [70](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim)) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+**VI 1925** — Zabójstwo po zebraniu. [57](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71066043)
+
+**1 V 1926** — Nowy tor do Wierzchowa. [55](https://archive.org/details/zeitungdesverein1926unse)
+
+**VIII 1932** — Wyrok na robotnika Schirka. [59](https://www.digitale-sammlungen.de/de/view/bsb00011779?page=796)
+
+**IX 1936** — Strażacy pomagają po polskiej stronie. [60](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
+
+**31 VII 1947** — Urzędowa nazwa Brzeźno. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090)
+
+**14 IX 1947** — 34 rodziny polskie i 3 ukraińskie. [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**XI 1952** — Spółdzielnia produkcyjna. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66997)
+
+**20 V 1984** — Poświęcenie nowego kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+**V 2004** — Saperzy zabierają bombę z drogi. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+**IX 2006** — Krzyż na dawnym cmentarzu. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Brzeźnie?
+
+*Mieszkańcy wsi*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1773 | 108 | Luteranie i katolicy razem. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) |
+| 1818 | 96 | 21 domów z paleniskiem. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) |
+| 1867 | 259 | [22](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 284 | 33 domy, 189 ewangelików i 95 katolików. [22](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1885 | 302 | 36 domów. [23](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1895 | 317 | 37 domów. [24](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 304 | 140 ewangelików i 164 katolików. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 353 | 39 domów. [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 1925 | 419 | [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 411 | [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 386 | [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2025 | 283 | [70](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim)) |
+
+### Imiona i nazwiska
+
+**Kunrad** — sołtys, 1348 rok
+
+**Johannes de Barkenfelde** — komtur, wydał dokument wsi
+
+**Ludolf Hake** — komtur, oddał brakującą ziemię
+
+**Joachim Manzeke** — luterański kaznodzieja, około 1570 roku
+
+**Jan Bonin** — młynarz znad jeziora Mankowo, 1609 rok
+
+**Karol X Gustaw** — król Szwecji, zima 1656/1657
+
+**Hertmanus Berent i Paulus Bortman** — luteranie, opiekunowie katolickiego kościoła
+
+**David Redmann** — parobek, zniknął w 1838 i 1845 roku
+
+**Carl Dobrint i Carl Schulz** — nauczyciele, 1838 i 1843 rok
+
+**August Biederstedt** — lekarz, 1857–1897
+
+**Albert Trabandt** — filolog i nauczyciel, 1857–1903
+
+**Wilhelm August Bartmann** — sierżant, poległ w 1870 roku
+
+**Gustav Spielmann** — nauczyciel, urodzony w 1857 roku
+
+**Albert Biederstedt** — rolnik, prowadził kółko rolnicze
+
+**Auguste Gast** — wdowa, sprzedała 113 hektarów w 1899 roku
+
+**Erich Bennewitz** — uczeń, świadek w procesie w 1901 roku
+
+**Johann Schirk** — robotnik, skazany w 1932 roku
+
+**Franciszek Sowiźrał** — proboszcz Rychnów, 2006 rok
+
+**Bertha Günther z domu Sieratzki** — jej nagrobek stoi na dawnym cmentarzu
+
+### Gdzie szukać śladów rodziny?
+
+Wsi o nazwie Briesen i Brzeźno było bardzo wiele, a w tym samym powiecie dwie. Szukaj zestawu *Deutsch Briesen*, *Dt. Briesen* albo *Königlich Briesen, Kreis Schlochau*. Sam zapis *Briesen, Kreis Schlochau* może oznaczać też Brzeźno Szlacheckie w gminie Lipnica, dawniej *Adlig* albo *Polnisch Briesen*. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+Ewangelicy należeli do parafii w Chojnicach. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) Katolicy do 1889 roku do Debrzna, potem do Chojnic. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) W 1910 roku urząd stanu cywilnego był w Ględowie (*Standesamt Lichtenhagen*). [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie dawnego budynku stacji. Zdjęcie szkoły sprzed 1945 roku. Wspomnienia pierwszych rodzin z 1945 i 1947 roku. Zdjęcia z budowy kościoła.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Brzeźnem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Brzeźno (Deutsch Briesen)
+
+Wieś przy długim stawie, na północ od niej stacja. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Rychnowy (Richnau)
+
+W wyborach z 1898 roku chodzono stąd głosować do Brzeźna. [50](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+### Nieżywięć (Niesewanz)
+
+Przez siedem miesięcy przystanek w Brzeźnie nosił nazwę tej wsi. [37](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) [39](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
+
+### Ottoshof (Ottoshof)
+
+Najpewniej pole, które wieś dostała w 1352 roku. W 1899 roku był tu osobny majątek. Gmina zgodziła się wyłączyć go ze swoich granic, żeby mogły go kupić lasy państwowe. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750)
+
+### Ględowo (Lichtenhagen)
+
+W 1609 roku także te chłopi musieli mleć u Bonina. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Jęczniki (Groß Jenznick)
+
+Przy drodze do Jęcznik są dwa szańce. [3](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+### Chojnice (Konitz)
+
+Najbliższe miasto. Od 1889 roku parafia tutejszych katolików, od 1920 roku za granicą. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) [70](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim))
+
+### Moszczenica (Mosnitz)
+
+Sąsiednia wieś, w latach 1920–1939 po polskiej stronie. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Dworzec Wierzchowo (Bahnhof Firchau)
+
+Tu dochodził nowy tor z 1926 roku. [55](https://archive.org/details/zeitungdesverein1926unse)
+
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer od stacji do dawnego cmentarza
+
+Mapa z 1935 roku. Zaczynamy na stacji, idziemy wzdłuż stawu przez wieś i kończymy przy nowym torze.
+
+### Przystanek (Bahnhof)
+
+Czynny od 1 października 1895 roku. Na ziemi, którą wieś oddała bezpłatnie. [37](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.294.26564897/page/n1/mode/1up)
+
+### Tor do Chojnic (Strecke nach Konitz)
+
+W 1935 roku kończył się przy słupach granicznych, tuż za krawędzią tej mapy. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Staw (Dorfteich)
+
+Długi staw między dwiema wiejskimi drogami. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Dawny cmentarz (Friedhof)
+
+Na południowym skraju wsi. Krzyż stoi tu od 2006 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+### Droga do Jęcznik (Weg nach Jenznick)
+
+Przy tej drodze są dwa z trzech szańców opisanych w 1907 roku. Gdzie dokładnie, nie podano. [3](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+### Łuk z 1926 roku (Neue Strecke)
+
+Nowy tor omijał wieś od wschodu i południa. [55](https://archive.org/details/zeitungdesverein1926unse) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+## Deutsch Briesen im Kreis Schlochau
+
+Brzeźno, bis 1945 Deutsch Briesen, liegt zwischen Schlochau und Konitz. Am 29. Februar 1348 gab der Komtur Johannes von Barkenfelde dem Schulzen Kunrad 55 Hufen. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1352 fehlten dreieinhalb Hufen, und der Komtur Ludolf Hake gab dem Dorf ein Feld zwischen Richnau, Bergelau und Woltersdorf, vermutlich das spätere Ottoshof. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Im Winter 1656/57 leitete König Karl X. von Schweden von hier aus die Belagerung von Konitz. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100) 1664 waren von achtzehn Bauern noch vier übrig. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+1895 bekam das Dorf einen Haltepunkt, zuerst unter dem Namen Niesewanz. Seit dem 1. Mai 1896 hieß er Dt. Briesen. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.294.26564897/page/n1/mode/1up) [39](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162) Von 1920 bis 1939 war er die letzte deutsche Station vor der polnischen Grenze. [70](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim)) Hier wurden 1857 der Arzt August Biederstedt und der Philologe Albert Trabandt geboren. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) [32](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444)
+
+Einwohner: 284 im Jahr 1871, 353 im Jahr 1910, 386 im Jahr 1939. [22](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+Zur Familienforschung: Standesamt Lichtenhagen (1910), evangelische Pfarrei Konitz, katholische Pfarrei bis 1889 Preußisch Friedland, danach Konitz. Nicht verwechseln mit Adlig (Polnisch) Briesen im selben Kreis. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 22](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 36–37 (obrazy 58–59): przywilej dla sołtysa Kunrada z 29 II 1348 r., 55 łanów, cztery łany dla kościoła, objaśnienia wydawcy o błędnej dacie 1344. — Odczyt ze skanu · XII 2026
+
+2. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 36](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 50–51 (obrazy 72–73): 5 IV 1352 r. komtur Hake dodaje wsi pole, bo brakowało jej 3½ łanu. — Odczyt ze skanu · XII 2026
+
+3. [Roczniki Towarzystwa Naukowego w Toruniu, t. 14, 1907 (K. Kościński)](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 116 (obraz 122): data 1344, potwierdzenia królewskie z 1661 i 1766 r., trzy szańce „z szwedzkich czasów”. — Odczyt ze skanu · XII 2026
+
+4. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570, druk 1911](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up) · ŁAC  
+   S. 225: „Brzieszno villa in qua templum, habet 51 mansos”; płaci podstarosta Andrzej Obieszierski. Wydawca objaśnia: Briesen, Brzeźno. — Odczyt ze skanu · XII 2026
+
+5. [P. Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji i przeciwreformacji, 1925](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   S. 18 i 20 (obrazy 20 i 22): Jan Elhard bierze sześć kościołów wiejskich, kazania Joachima Manzeke. — Tekst rozpoznany maszynowo · XII 2026
+
+6. [Documenta Capitaneatus Slochoviensis, wyd. P. Panske, nr 46](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 60 (obraz 82): przywilej młyna Mankowo z 20 V 1609 r., przymus mielenia dla Brzeźna. — Odczyt ze skanu · XII 2026
+
+7. [Documenta Capitaneatus Slochoviensis, wyd. P. Panske, nr 63](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 82–83 (obrazy 104–105): 20 III 1622 r., młyn Jana Bonina, psy myśliwskie i tuczenie wieprzów. — Odczyt ze skanu · XII 2026
+
+8. [Atlas cmentarzy „Po ewangelicku”: Brzeźno, oprac. Ł. Sikorra](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) · PL  
+   Wizytacja 1652–1653, rozbiórka kościoła w 1818 r., cmentarz, dawna szkoła, kościół z 1984 r. — Opracowanie wtórne · odczyt XII 2026
+
+9. [F. Schmitt, Geschichte des Deutsch-Croner Kreises, 1867](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100) · DE  
+   S. 92: Karol X „in Person nach Briesen (im Schlochauer Kreise)”, stąd kieruje oblężeniem Chojnic, 1657. — Odczyt ze skanu · XII 2026
+
+10. [A. Blanke, Schlochau zur Zeit der Radziwills, Heimatkalender für den Kreis Deutsch Krone 1936](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465) · DE  
+   S. 127: zimowa kwatera króla Szwecji w Deutsch Briesen, zaraza, obowiązki sołtysów z 1662 r. — Tekst rozpoznany maszynowo · XII 2026
+
+11. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, druk 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 152–153 (obrazy 170–171): z 18 gburów zostało 4, karczma, kowal, pusty kościół. — Odczyt ze skanu · XII 2026
+
+12. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen II, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165) · DE  
+   S. 17: „Briesen oder Brzezno”, 22 dymy, kościół filialny Debrzna, mylnie „adeliches Dorf”. — Odczyt ze skanu · XII 2026
+
+13. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen II, 1789, opis urzędów](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=90) · DE  
+   S. 76: Briesen wśród wsi królewskiego urzędu Schlochau, kościół filialny Debrzna. — Odczyt ze skanu · XII 2026
+
+14. [F. L. von Schroetter, mapa Prus 1:150 000, arkusz XIV Schlochau, 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Wieś na skrzyżowaniu dróg do Rychnów, Lichtenhagen, Schönfeld i Mosnitz. — Odczyt ze skanu · XII 2026
+
+15. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1838](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=460) · DE  
+   S. 222: Carl Dobrint, nauczyciel ewangelicki, mianowany na stałe 27 II 1838 r. — Odczyt ze skanu · XII 2026
+
+16. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=302) · DE  
+   S. 148: Carl Schulz, nauczyciel ewangelicki, mianowany na stałe 3 III 1843 r. — Odczyt ze skanu · XII 2026
+
+17. [Öffentlicher Anzeiger do Amtsblatt Marienwerder, 1838](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=763) · DE  
+   List za parobkiem Davidem Redmannem, Chełmno 23 X 1838 r., z rysopisem. — Odczyt ze skanu · XII 2026
+
+18. [Öffentlicher Anzeiger do Amtsblatt Marienwerder, 1845](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=128) · DE  
+   Drugi list za Redmannem, Gniew 9 II 1845 r. — Odczyt ze skanu · XII 2026
+
+19. [Öffentlicher Anzeiger do Amtsblatt Marienwerder, 1840](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=771) · DE  
+   Licytacja polowania na polach ośmiu wsi 23 XI 1840 r. w człuchowskiej aptece. — Odczyt ze skanu · XII 2026
+
+20. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) · DE  
+   S. 126–127, nr 30: Briesen, Königl.: 28 domów, 242 mieszkańców. — Odczyt ze skanu · XII 2026
+
+21. [Danziger Zeitung, 9 IX 1870, lista strat](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604692) · DE  
+   „Serg. Wilh. Aug. Bartmann aus Dt. Briesen (Kr. Schlochau), todt”: 1. Zachodniopruski Pułk Grenadierów nr 6, 2. kompania, strzał w głowę. — Tekst rozpoznany maszynowo · XII 2026
+
+22. [Die Gemeinden und Gutsbezirke des Preussischen Staates, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+   33 domy, 284 mieszkańców, 259 w 1867 r., wyznanie, czytanie i pisanie. Za plikiem WSPOLNE-1871. — Sprawdzono ze źródłem · XII 2026
+
+23. [Gemeindelexikon Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+   S. 172–173 skanu, nr 19: 1077 ha, 36 domów, 302 mieszkańców. — Odczyt ze skanu · XII 2026
+
+24. [Gemeindelexikon Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   S. 172–173 skanu: 37 domów, 317 mieszkańców, parafia Konitz. — Odczyt ze skanu · XII 2026
+
+25. [Gemeindelexikon Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+   S. 110–111: 304 mieszkańców, 22 z językiem polskim; przystanek kolejowy 4 osoby, Ottoshof 15. — Odczyt ze skanu · XII 2026
+
+26. [Gemeindelexikon für die Regierungsbezirke Danzig und Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
+   Nr 19 (n61–n62): 353 mieszkańców, 112 z językiem polskim. — Odczyt ze skanu · XII 2026
+
+27. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276) · DE  
+   S. 264, tablica XVI: 302 mieszkańców, przy „Abwanderer” kreska. — Odczyt ze skanu · XII 2026
+
+28. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) · DE  
+   S. 123, nr 4: szkoła ewangelicka, 61 uczniów, nauczyciel Gustav Spielmann. — Odczyt ze skanu · XII 2026
+
+29. [Amtsblatt der Königlichen Regierung zu Marienwerder nr 35, 28 VIII 1889](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) · DE  
+   S. 339–340 skanu: katolicy dawnej filii św. Wawrzyńca przechodzą z Debrzna do Chojnic; pieniądze i ziemia kościelna. — Odczyt ze skanu · XII 2026
+
+30. [A. Biederstedt, rozprawa lekarska o situs viscerum inversus, Greifswald 1884](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) · DE  
+   S. 30 skanu, życiorys: urodzony 24 IX 1857 r. w Briesen, Kreis Schlochau, syn Alberta Biederstedta. — Odczyt ze skanu · XII 2026
+
+31. [Die Mecklenburgischen Aerzte von den ältesten Zeiten bis zur Gegenwart, 1901, nr 1046](https://www.digitale-sammlungen.de/de/view/bsb12068270?page=223) · DE  
+   „Deutsch-Briesen bei Konitz”; od X 1884 r. lekarz w Satow, zmarł w Rostocku 10 I 1897 r. — Odczyt ze skanu · XII 2026
+
+32. [Sprawozdanie szkolne, Grudziądz 1904, nekrolog Alberta Trabandta](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444) · DE  
+   Urodzony 25 XI 1857 r. „zu Dt.-Briesen im Kreise Schlochau”, zmarł 18 IV 1903 r. po sześciu tygodniach choroby, 18 lat uczył w Grudziądzu. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Jahresbericht szkoły w Grudziądzu, 1889, życiorys Alberta Trabandta](https://www.digitale-sammlungen.de/de/view/bsb11491845?page=41) · DE  
+   Urodzony 25 XI 1857 r. w Briesen, rozprawa z 1883 r. o deklamacjach przypisywanych Kwintylianowi. — Tekst rozpoznany maszynowo · XII 2026
+
+34. [Der Gesellige (Grudziądz), 13 III 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_060_246740) · DE  
+   Kolej obiecuje przystanek, jeśli gmina da ziemię za darmo; zebranie gminne się zgadza. — Tekst rozpoznany maszynowo · XII 2026
+
+35. [Der Gesellige (Grudziądz), 9 V 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_106_246878) · DE  
+   Na przystanek brak w tym roku pieniędzy; plan na 1895/96. — Tekst rozpoznany maszynowo · XII 2026
+
+36. [Der Gesellige (Grudziądz), 22 XII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_299_247900) · DE  
+   Kółko rolnicze Dt. Briesen–Niesewanz: 37 członków, na zebraniu landrat Kersten. — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1895](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649) · DE  
+   Od 1 X 1895 r. przystanek „Niesewanz”. — Tekst rozpoznany maszynowo · XII 2026
+
+38. [Altpreußische Zeitung (Elbląg) nr 294, 15 XII 1895](https://archive.org/details/dlibra.bibliotekaelblaska.pl.294.26564897/page/n1/mode/1up) · DE  
+   Gmina prosi o zmianę nazwy przystanku na swojej ziemi, minister się zgadza. — Odczyt ze skanu · XII 2026
+
+39. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1896, obwieszczenie nr 15](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162) · DE  
+   S. 82: od 1 V 1896 r. przystanek nazywa się „Dt. Briesen”; Gdańsk 5 III 1896 r. — Odczyt ze skanu · XII 2026
+
+40. [Der Gesellige (Grudziądz), 17 II 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_040_264015) · DE  
+   Strzał przy bramie gospodarza B. — Tekst rozpoznany maszynowo · XII 2026
+
+41. [Der Gesellige (Grudziądz), 14 III 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064) · DE  
+   Areszt śledczy za usiłowanie zabójstwa dla zbiegłego Karla Günthera, 26 lat, z Dt. Briesen. — Tekst rozpoznany maszynowo · XII 2026
+
+42. [Der Gesellige (Grudziądz), 12 VI 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) · DE  
+   Pokaz zwierząt w Człuchowie: nagrody Biederstedta i Bennwitza. — Tekst rozpoznany maszynowo · XII 2026
+
+43. [Danziger Neueste Nachrichten nr 145, 1897](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) · DE  
+   Od 21 VI 1897 r. pomocniczy punkt pocztowy w Deutsch-Briesen. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [Der Gesellige (Grudziądz), 18 XII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) · DE  
+   Petycja o miejsce załadunku towarów przy przystanku. — Tekst rozpoznany maszynowo · XII 2026
+
+45. [Der Gesellige (Grudziądz), 27 X 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497) · DE  
+   Wdowa Auguste Gast sprzedaje 113 ha za 70 200 marek. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Der Gesellige (Grudziądz), 28 XII 1898, ogłoszenie](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) · DE  
+   Ta sama wdowa żądała 78 000 marek; „tuż przy wsi przystanek kolejowy”. — Tekst rozpoznany maszynowo · XII 2026
+
+47. [Thorner Presse, I 1899](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750) · DE  
+   Ottoshof ma wyjść z gminy, żeby kupił go fiskus leśny. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [Thorner Ostdeutsche Zeitung, 12 VIII 1899, za „Konitzer Tageblatt”](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up) · DE  
+   Kobieta z Dt. Briesen wpada z dzbankiem pod ruszający pociąg. — Odczyt ze skanu · XII 2026
+
+49. [Verhandlungen des Reichstages, 1891, protest wyborczy](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) · DE  
+   S. 345–346 skanu: lokal w Briesen (302), nie w Niesewanz (580). — Tekst rozpoznany maszynowo · XII 2026
+
+50. [Verhandlungen des Preußischen Abgeordnetenhauses, 1899, protest wyborczy](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) · DE  
+   Richnau (711) i Niesewanz (535) głosują w Briesen (317). — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Der Prozeß gegen Moritz Lewy (Konitz, 13.–16. Februar 1901), stenogram](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248) · DE  
+   S. 242–245: zeznanie piętnastoletniego Ericha Bennewitza z Deutsch-Briesen. Obejrzano s. 242–243 (skany 248–249), dalej tekst maszynowy. — Odczyt ze skanu · XII 2026
+
+52. [Die Presse (Toruń) nr 32, 7 II 1915, za „Flatower Zeitung”](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_032_168905) · DE  
+   Zderzenie pociągów koło stacji Dt. Briesen: 7 zabitych, 13 rannych, 16 koni. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Die Presse (Toruń) nr 36, 11 II 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_036_168910) · DE  
+   Pogrzeb żołnierzy w Chojnicach 8 II 1915 r. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [Mapa topograficzna 1:25 000, arkusz 2370 Schlochau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
+   Wieś wokół stawu, stacja „Bf.”, tor ucięty na granicy, łuk nowej linii na Wierzchowo. — Odczyt ze skanu · XII 2026
+
+55. [Zeitung des Vereins Deutscher Eisenbahnverwaltungen, 1926](https://archive.org/details/zeitungdesverein1926unse) · DE  
+   Obwieszczenie z 7 IV 1926 r.: 1 V 1926 r. otwarcie linii Dt. Briesen–Firchau, bez stacji pośrednich; potem wzmianka o 8,1 km. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Reichstag, IV. Wahlperiode, druk o budowie kolei, 1930](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) · DE  
+   „Umgehungskurve Firchau–Deutsch Briesen” zamiast węzła w Chojnicach. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Posener Tageblatt, 1 VII 1925, wiadomość z Człuchowa z 24 VI](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71066043) · DE  
+   Zabójstwo wydalonego z Polski czeladnika ślusarskiego po zebraniu w Dt. Briesen. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) · DE  
+   S. 71, nr 74: szkoła katolicka, 2 klasy, 52 dzieci. — Odczyt ze skanu · XII 2026
+
+59. [Fürstenfeldbrucker Zeitung, 14 VIII 1932](https://www.digitale-sammlungen.de/de/view/bsb00011779?page=796) · DE  
+   Robotnik Johann Schirk z Deutsch-Briesen: 4 lata ciężkiego więzienia za szpiegostwo dla Polski. — Odczyt ze skanu · XII 2026
+
+60. [Pielgrzym nr 119, 3 X 1936](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990) · PL  
+   Skan 6: niemieckie straże, także z Deutsch Briesen, gaszą pożar po polskiej stronie. Za kwerendą dla Nieżywięcia. — Sprawdzono ze źródłem · XII 2026
+
+61. [Deutsche Rundschau in Polen, 26 IX 1936](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74353264) · DE  
+   Ten sam pożar: straże z Niesewanz, Deutsch-Briesen i Schlochau, dom ocalony, brak wody. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [M. Rademacher, Deutsche Verwaltungsgeschichte: Kreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Ludność: 419 (1925), 411 (1933), 386 (1939). — Opracowanie wtórne · odczyt XII 2026
+
+63. [R. Drozd, tabela osadnictwa z 1947 r., Słupskie Studia Historyczne nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 237 (obraz 241): 14 IX 1947 r. we wsi 34 rodziny polskie i 3 ukraińskie. W druku 8,1 procent. — Odczyt ze skanu · XII 2026
+
+64. [Szczeciński Dziennik Wojewódzki nr 9, 31 VII 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) · PL  
+   Nr 139: „Brzeźno, -na, brzezieński, człuchowski, Deutsch Briesen”. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Głos Koszaliński nr 283, 26 XI 1967, „Przed 15 laty”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66997) · PL  
+   XI 1952 r.: „W gromadzie Brzeźno w powiecie człuchowskim chłopi zorganizowali spółdzielnię produkcyjną”. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [Głos Słupski nr 273, 1 X 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70602) · PL  
+   Rolnicy chcą ponownego otwarcia zlewni mleka. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Dziennik Człuchowski nr 22, 28 V 2004, „Po bombie jeździli”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) · PL  
+   Niemiecka bomba lotnicza w polnej drodze koło Brzeźna i Rychnów. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [Dziennik Człuchowski nr 15, 15 IV 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778) · PL  
+   Rachunki za ścieki i tańszy chleb z samochodu z Chojnic. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [Dziennik Człuchowski nr 37, 15 IX 2006, „Czas zmienił ludzi”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) · PL  
+   S. 7: krzyż na poniemieckim cmentarzu, wspomnienie nabożeństwa sprzed lat. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [Wikipedia: Brzeźno (wieś w powiecie człuchowskim)](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim)) · PL  
+   SIMC 0742730, nazwa kaszubska Brzézno, 283 mieszkańców (2025). W latach 1920–1939 ostatnia niemiecka stacja przed granicą. — Opracowanie wtórne · odczyt XII 2026
+
+71. [Wikipedia: Brzeźno Człuchowskie (przystanek kolejowy)](https://pl.wikipedia.org/wiki/Brze%C5%BAno_Cz%C5%82uchowskie) · PL  
+   Przystanek kolejowy; do 9 pasażerów na dobę w 2022 r. — Opracowanie wtórne · odczyt XII 2026
+
+72. [Jaqbpl, przystanek Brzeźno Człuchowskie, 7 III 2026, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:BrzeznoCzluchowskieTrainStop.jpg) · PL  
+   Peron z tablicą stacji. — Sprawdzono ze źródłem · XII 2026
+
+73. [Kronika Rychnów, rozdział o 1945 roku](https://adamzorib.github.io/rychnowy/) · PL  
+   Sąsiednie Rychnowy zajęte 26 lutego 1945 roku. — Sprawdzono ze źródłem · XII 2026
+
+74. [Konitzer Mordaffäre, niemiecka Wikipedia (za Ch. Nonnem i H. W. Smithem, 2002)](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) · DE  
+   Śmierć Ernsta Wintera, fałszywe oskarżenie Żydów, zamieszki, sprawa nigdy niewyjaśniona. — Opracowanie wtórne · odczyt XII 2026
+
+75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1348, 1352, 1609 i 1622 oraz opis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
