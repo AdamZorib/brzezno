@@ -194,7 +194,7 @@ W czerwcu 1925 roku szukał tu pracy czeladnik ślusarski, dopiero co wydalony
 
 ### Szkoła zmienia wyznanie
 
-Czterdzieści lat wcześniej szkoła była ewangelicka. W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwoje nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+Czterdzieści lat wcześniej szkoła była ewangelicka. W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwóch nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ### Wiadomości z granicy
 
@@ -429,7 +429,7 @@ Sąsiednia wieś, w latach 1920–1939 po polskiej stronie. [54](http://maps.ma
 
 Tu dochodził nowy tor z 1926 roku. [55](https://archive.org/details/zeitungdesverein1926unse)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od stacji do dawnego cmentarza
 
