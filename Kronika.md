@@ -110,7 +110,7 @@ Zimą 1896 roku polowano u Ristaua. Ośmiu strzelców położyło 46 zajęcy. 
 
 Jesienią 1857 roku urodzili się w Brzeźnie dwaj chłopcy. August Biederstedt 24 września, Albert Trabandt 25 listopada. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) [32](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444) Obaj poszli do gimnazjum w Chojnicach i na uniwersytet w Greifswaldzie. Obaj zrobili doktorat. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) [33](https://www.digitale-sammlungen.de/de/view/bsb11491845?page=41)
 
-August opisał człowieka, który miał narządy po odwrotnej stronie ciała. Został lekarzem w Satow w Meklemburgii. Umarł w 1897 roku, miał 39 lat. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) [31](https://www.digitale-sammlungen.de/de/view/bsb12068270?page=223) Albert zajął się dawnymi łacińskimi mowami i osiemnaście lat uczył w gimnazjum w Grudziądzu. Zmarł 18 kwietnia 1903 roku, po sześciu tygodniach choroby. W pierwszym dniu lekcji szkoła odprowadziła go na cmentarz. [33](https://www.digitale-sammlungen.de/de/view/bsb11491845?page=41) [32](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444)
+August opisał człowieka, który miał narządy po odwrotnej stronie ciała. Został lekarzem w Satow w Meklemburgii. Umarł w 1897 roku, miał 39 lat. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) [31](https://www.digitale-sammlungen.de/de/view/bsb12068270?page=223) Albert zdał maturę w 1878 roku. Zwolniono go z egzaminu ustnego. [81](https://archive.org/details/kpbc.umk.pl.570_Konitz_Programm_des_1878_001_217373/page/n44) Potem zajął się dawnymi łacińskimi mowami i osiemnaście lat uczył w gimnazjum w Grudziądzu. Zmarł 18 kwietnia 1903 roku, po sześciu tygodniach choroby. W pierwszym dniu lekcji szkoła odprowadziła go na cmentarz. [33](https://www.digitale-sammlungen.de/de/view/bsb11491845?page=41) [32](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444)
 
 W całej wsi mieszkało wtedy około 250 osób. [22](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Czy chłopcy się przyjaźnili, nie wiemy.
 
@@ -720,6 +720,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+81. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1878](https://archive.org/details/kpbc.umk.pl.570_Konitz_Programm_des_1878_001_217373/page/n44) · DE  
+   S. 45: maturzyści z roku szkolnego 1877/78. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
