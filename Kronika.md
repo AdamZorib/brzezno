@@ -84,6 +84,12 @@ Mapa Schröttera. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroet
 
 W 1818 roku na rozkaz władz rozebrano kościół świętego Wawrzyńca. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Dziesięć lat później rozwiązano gminę kościelną. Jej pieniądze, 520 talarów, przeszły do [Debrzna](https://adamzorib.github.io/debrzno/). [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Następny kościół stanął we wsi dopiero po 166 latach.
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Briesen”, najpewniej szkoła wiejska w Brzeźnie. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Wiersz niżej stoi drugie „Briesen”, z dopiskiem „Brzeznow”. To najpewniej [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/). Dopisek dodano pewnie po to, żeby nie pomylić obu wsi.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### „Bo udawał niemego”
 
 We wrześniu 1838 roku w Chełmnie zatrzymano parobka Davida Redmanna z Brzeźna. Nie miał papierów. Drugi powód zapisano wprost: „bo udawał niemego”. Odesłano go do domu. Miesiąc później do Brzeźna wciąż nie dotarł. [17](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=763)
@@ -275,6 +281,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1773** — 108 mieszkańców. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
 
 **1818** — Rozebrano kościół. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+**1823** — Szkoła w Brzeźnie zamawia kronikę wydaną w Królewcu. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **23 X 1838** — Pierwszy list za Davidem Redmannem. [17](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=763)
 
@@ -723,6 +731,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1878](https://archive.org/details/kpbc.umk.pl.570_Konitz_Programm_des_1878_001_217373/page/n44) · DE  
    S. 45: maturzyści z roku szkolnego 1877/78. — Odczyt ze skanu · XII 2026
+
+82. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII: „Die Dorfschule zu Briesen”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
