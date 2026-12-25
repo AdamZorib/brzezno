@@ -80,7 +80,7 @@ Mapa Schröttera. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroet
 
 ### Koniec świętego Wawrzyńca
 
-W 1818 roku na rozkaz władz rozebrano kościół świętego Wawrzyńca. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Dziesięć lat później rozwiązano gminę kościelną. Jej pieniądze, 520 talarów, przeszły do Debrzna. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Następny kościół stanął we wsi dopiero po 166 latach.
+W 1818 roku na rozkaz władz rozebrano kościół świętego Wawrzyńca. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Dziesięć lat później rozwiązano gminę kościelną. Jej pieniądze, 520 talarów, przeszły do [Debrzna](https://adamzorib.github.io/debrzno/). [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Następny kościół stanął we wsi dopiero po 166 latach.
 
 ### „Bo udawał niemego”
 
