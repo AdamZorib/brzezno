@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Trzy i pół łanu za mało
 
-Brzeźno leży między [Człuchowem](https://adamzorib.github.io/czluchow/) a Chojnicami, przy linii kolejowej. Do 1945 roku nazywało się Deutsch Briesen. Wcześniej pisano też „Briesen, Königlich”, czyli królewskie. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W tym samym powiecie było bowiem drugie Brzeźno, szlacheckie. Leży dziś w gminie Lipnica i ma własną historię. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+Brzeźno leży między Człuchowem a Chojnicami, przy linii kolejowej. Do 1945 roku nazywało się Deutsch Briesen. Wcześniej pisano też „Briesen, Königlich”, czyli królewskie. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W tym samym powiecie było bowiem drugie Brzeźno, szlacheckie. Leży dziś w gminie Lipnica i ma własną historię. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
 
 ### Sołtys Kunrad
 
@@ -151,6 +151,8 @@ Pociągi z Człuchowa do Chojnic mijały wieś bez zatrzymywania. W marcu 1894
 ![Cudza nazwa](assets/stacja18951896.webp)
 
 U góry gazeta o prośbie wsi, u dołu urzędowa zmiana nazwy przystanku. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.294.26564897/page/n1/mode/1up) [39](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
+
+Z Brzeźna mogła ruszać jeszcze jedna kolej. W marcu 1896 roku komisja chciała, żeby zaczynała się tu nowa linia przez północno-wschodnią część powiatu. [Człuchów](https://adamzorib.github.io/czluchow/) zaprotestował i tor poprowadzono z miasta. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
 Kolej przydawała się od razu. W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do załadunku. [44](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) Wdowa Auguste Gast sprzedawała 113 hektarów i w ogłoszeniu podkreśliła, że przystanek jest tuż przy wsi. Chciała 78 000 marek, dostała 70 200. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497)
 
@@ -799,6 +801,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Die Presse nr 146, VI 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) · DE  
    Wiadomość z Chojnic z 22 czerwca: majątek Dt. Briesen sprzedany za 215 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [„Der Gesellige”, Grudziądz, nr 75, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) · DE  
+   Wiadomość z Człuchowa z 26 marca: nowa kolej ma wyjść z Brzeźna — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
