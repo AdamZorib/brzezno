@@ -26,6 +26,8 @@ W 1352 roku okazało się, że ziemi jest mniej, niż zapisano. Brakowało trz
 
 To daleko, ponad pięć kilometrów od Brzeźna. Właśnie między tymi trzema wsiami leżał później Ottoshof. Jeszcze w 1905 roku liczono go do Brzeźna, choć od wsi oddzielały go pola Rychnów. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Najpewniej to ten sam kawałek ziemi, ponad pięćset lat później.
 
+W styczniu 1899 roku Ottoshof zaproponowano na sprzedaż lasom państwowym. Miał prawie 148 hektarów, głównie lekkiej ziemi. Gmina Brzeźno zgodziła się go odłączyć. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750/page/n4) Czy lasy go kupiły, nie wiemy. W spisie z 1905 roku nadal należał do wsi. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
 ![Pole w zamian za brakujące łany](assets/pole1352.webp)
 
 Dwa fragmenty z sąsiednich stron. W dolnym fragmencie, w siódmym wierszu, granica idzie do drogi, „którą chodzi się do miasta Chojnice”. Druk z 1921 roku. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -180,6 +182,28 @@ W marcu 1900 roku zamordowano w Chojnicach gimnazjalistę Ernsta Wintera, syn
 
 Zeznawał też piętnastoletni uczeń z Brzeźna, Erich Bennewitz. Mieszkał na stancji w tym samym domu co Winter. Lewy’ego znał, bo ten raz przyjechał do jego ojca w sprawie bydła. „Kupił?” „Nie, nic nie kupił”. Chłopiec twierdził, że widział obu razem w drzwiach. [52](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248) To zeznanie z miasta, w którym szczuto na Żydów. Sąd skazał jednak Lewy’ego za krzywoprzysięstwo. Proces i wyrok budziły ostry spór, bo takie zeznania niczego nie dowodziły. W sprawie samego zabójstwa śledztwo nie potwierdziło podejrzeń wobec rodziny Lewych. Mordercy nigdy nie wykryto. [77](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
 
+### „Mnie zna każdy”
+
+Po śmierci gimnazjalisty Wintera antysemici wywołali w Chojnicach zamieszki. [77](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) 10 czerwca 1900 roku wybijano tam szyby w synagodze i u żydowskich kupców. Policja zatrzymała robotnika, który miał krzyczeć „Hepp Hepp”, stare hasło przeciw Żydom. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513947/page/n2) Pod ratuszem zebrał się tłum. Jeden ze świadków słyszał, jak August Kath, gospodarz z Brzeźna, mówił: „Muszę tego człowieka wydostać, wtedy wszystko będzie dobrze”. Drugi burmistrz widział Katha na czele ludzi, którzy weszli do ratusza. Spytał go o nazwisko. „Jestem gospodarz Kath z Brzeźna, mnie zna każdy”. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2)
+
+![„Mich kennt Jedermann”](assets/kath1900.webp)
+
+Zeznanie drugiego burmistrza Lemma. Na końcu fragmentu stoją słowa Katha: „Jestem gospodarz Kath z Brzeźna, mnie zna każdy”. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2)
+
+Zatrzymany był już wtedy w domu. Pierwszy burmistrz zeznał, że sam wpuścił kilku ludzi, w tym Katha, żeby to zobaczyli. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513947/page/n2) „No, skoro go nie ma, możemy iść do domu”, powiedział Kath. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2) Pod koniec czerwca sam trafił do aresztu. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_148_260255/page/n2) W październiku stanął przed sądem. Miał pięćdziesiąt lat i nigdy nie był karany. [84](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513947/page/n1) Mówił, że przyjechał do miasta na zakupy. Znajomy skarżył się tam, że „chrześcijan się zamyka, a Żydów chroni”. Kath miał go uspokajać. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513947/page/n2) Inny świadek zapamiętał go w tłumie z podniesioną ręką: „Ludzie, dziś musimy trzymać się razem, wszyscy za jednego, jeden za wszystkich”. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2)
+
+Na jego korzyść zeznawali ludzie z okolicy. Gospodarz Behnke z Brzeźna, który był z nim w ratuszu, powiedział, że Kath nie rozgniewa nawet małego dziecka. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2) Dobrze mówili o nim też wójt i sołtys, których wezwała obrona. Trzej inni oskarżeni dostali od pięciu do dziewięciu miesięcy więzienia. Dwóch winnych uczniów rzemiosła oddano rodzinom. Katha i pozostałych sąd uniewinnił. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513950/page/n0)
+
+### Ogień pod strzechą
+
+27 listopada 1900 roku po południu zapalił się dom gospodarza Rudena. Miał słomiany dach. Słomą kryte były też jego inne budynki. Wiatr wiał w dobrą stronę, a ludzie szybko pomogli. Spłonął tylko dom. Uratowano sąsiednie zagrody, bydło i część mebli. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n4)
+
+### Tysiąc podniebień
+
+3 lipca 1905 roku na majątku w Brzeźnie urodził się Wilhelm Müller, syn właściciela. Tu się wychował. Uczył się prawa i zdał pierwszy egzamin państwowy. W 1931 roku zaczął od nowa i poszedł na stomatologię. Do pracy doktorskiej posłużyły mu pomiary podniebień tysiąca pacjentów. Doktorem został 11 grudnia 1935 roku. [88](https://archive.org/details/IA40153712_0395/page/n24) Co robił później, nie wiemy.
+
+W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy.
+
 ### Język polski
 
 W 1905 roku 22 mieszkańców podało, że mówi po polsku. Pięć lat później było ich już 112 z 353, sami katolicy. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Skąd ta zmiana, spis nie wyjaśnia. Może przyjechali robotnicy, a może inaczej zadano pytanie.
@@ -304,9 +328,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1897** — Strzał przy bramie. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_040_264015)
 
+**I 1899** — Ottoshof na sprzedaż. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750/page/n4)
+
 **7 VIII 1899** — Kobieta i dzbanek pod pociągiem. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
 
+**10 VI 1900** — August Kath wchodzi z tłumem do ratusza w Chojnicach. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2)
+
+**27 XI 1900** — Płonie dom gospodarza Rudena. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n4)
+
+**3 VII 1905** — Na majątku rodzi się Wilhelm Müller, późniejszy doktor stomatologii. [88](https://archive.org/details/IA40153712_0395/page/n24)
+
 **1 XII 1910** — Spis: 112 z 353 mieszkańców mówi po polsku. [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+
+**VI 1911** — Majątek kupuje rolnik Schulz z Nakła. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1)
 
 **3 II 1915** — Zderzenie pociągów, siedmiu zabitych. [53](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_032_168905)
 
@@ -386,6 +420,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Auguste Gast** — wdowa, sprzedała 113 hektarów w 1899 roku
 
 **Erich Bennewitz** — uczeń, świadek w procesie w 1901 roku
+
+**August Kath** — gospodarz, sądzony po zamieszkach w Chojnicach w 1900 roku
+
+**Wilhelm Müller** — doktor stomatologii, urodzony w 1905 roku na majątku
 
 **Johann Schirk** — robotnik, skazany w 1932 roku
 
@@ -734,6 +772,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu Briesen”. — Odczyt ze skanu · XII 2026
+
+83. [Der Gesellige nr 148, 28 VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_148_260255/page/n2) · DE  
+   Wiadomość z Chojnic z 26 czerwca: aresztowano gospodarza Katha z Brzeźna. Miał brać udział w zamieszkach 10 czerwca. — Tekst rozpoznany maszynowo · XII 2026
+
+84. [Thorner Zeitung nr 245, 19 X 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513947/page/n1) · DE  
+   Lista oskarżonych przed sądem przysięgłych w Chojnicach: August Kath, gospodarz, 50 lat, Brzeźno, niekarany. — Odczyt ze skanu · XII 2026
+
+85. [Thorner Zeitung nr 245, 19 X 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513947/page/n2) · DE  
+   Co Kath powiedział sądowi o 10 czerwca i co zeznał burmistrz Deditius. — Tekst rozpoznany maszynowo · XII 2026
+
+86. [Thorner Zeitung nr 246, 20 X 1900, pierwszy arkusz](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2) · DE  
+   Świadkowie o Kacie: drugi burmistrz Lemm, sierżant Raddatz, handlowiec Bökel, kelner i gospodarz Behnke z Brzeźna. — Odczyt ze skanu · XII 2026
+
+87. [Thorner Zeitung nr 246, 20 X 1900, drugi arkusz](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513950/page/n0) · DE  
+   Drugi dzień procesu: zeznanie sołtysa Brzeźna i szwagra Katha, potem wyrok. — Odczyt ze skanu · XII 2026
+
+88. [Wilhelm Müller, Gaumenmessungen an 1000 Patienten, rozprawa doktorska, Halle 1936](https://archive.org/details/IA40153712_0395/page/n24) · DE  
+   Życiorys autora na końcu pracy: urodzony 3 lipca 1905 na majątku Deutsch-Briesen. — Odczyt ze skanu · XII 2026
+
+89. [Der Gesellige nr 280, 30 XI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n4) · DE  
+   Wiadomość z Chojnic z 28 listopada: pożar domu gospodarza Rudena w Brzeźnie. — Odczyt ze skanu · XII 2026
+
+90. [Thorner Presse nr 20, 1899](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 20 stycznia: majątek Ottoshof zaproponowano na sprzedaż lasom państwowym. — Odczyt ze skanu · XII 2026
+
+91. [Die Presse nr 146, VI 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) · DE  
+   Wiadomość z Chojnic z 22 czerwca: majątek Dt. Briesen sprzedany za 215 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
