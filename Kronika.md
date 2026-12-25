@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Trzy i pół łanu za mało
 
-Brzeźno leży między Człuchowem a Chojnicami, przy linii kolejowej. Do 1945 roku nazywało się Deutsch Briesen. Wcześniej pisano też „Briesen, Königlich”, czyli królewskie. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W tym samym powiecie było bowiem drugie Brzeźno, szlacheckie. Leży dziś w gminie Lipnica i ma własną historię. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+Brzeźno leży między [Człuchowem](https://adamzorib.github.io/czluchow/) a Chojnicami, przy linii kolejowej. Do 1945 roku nazywało się Deutsch Briesen. Wcześniej pisano też „Briesen, Königlich”, czyli królewskie. [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W tym samym powiecie było bowiem drugie Brzeźno, szlacheckie. Leży dziś w gminie Lipnica i ma własną historię. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
 
 ### Sołtys Kunrad
 
@@ -429,7 +429,7 @@ Sąsiednia wieś, w latach 1920–1939 po polskiej stronie. [54](http://maps.ma
 
 Tu dochodził nowy tor z 1926 roku. [55](https://archive.org/details/zeitungdesverein1926unse)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od stacji do dawnego cmentarza
 
