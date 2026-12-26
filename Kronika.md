@@ -256,7 +256,7 @@ W maju 1910 roku berlińska gazeta wyliczała majątki, które przeszły z r�
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 41 wpisów z miejscem Deutsch Briesen albo Königlich Briesen w powiecie człuchowskim. To dwie nazwy tej samej wsi. Wpisy dotyczą 31 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 5 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1916 roku: Ernst Sackczewski, Leo Stuwe. Z 1918 roku: Richard Maßloch. Z 1919 roku: Wilhelm Roggenbuck, Franz Kupszyk. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1916 roku: Ernst Sackczewski, Leo Stuwe. Z 1918 roku: Richard Maßloch. Z 1919 roku: Wilhelm Roggenbuck, Franz Kupszyk. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Leo Struwe z 3. rezerwowego pułku piechoty był ranny na liście ze stycznia 1915 roku. W sierpniu 1916 roku stoi, że nie żyje Leo Stuwe z tego samego pułku. [93](https://doi.org/10.5281/zenodo.18330751) To najpewniej jeden człowiek. Dziewiętnaście wpisów ma samo „Briesen”. Mogło chodzić o tę wieś albo o [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/), więc ich nie liczono. [93](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
