@@ -106,13 +106,19 @@ U góry list z Chełmna z rysopisem, u dołu list z Gniewu. [17](https://ww
 
 ### Nauczyciele
 
-W 1838 roku wieś miała już ewangelicką szkołę. Na stałe mianowano wtedy nauczyciela Carla Dobrinta, a w 1843 roku Carla Schulza. [15](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=460) [16](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=302)
+W 1838 roku wieś miała już ewangelicką szkołę. Na stałe mianowano wtedy nauczyciela Carla Dobrinta, a w 1843 roku Carla Schulza. [15](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=460) [16](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=302) W styczniu 1869 roku urzędowa gazeta podała, że pruską odznakę honorową dostał Dobrindt z Brzeźna. Zapisano go jako rentiera, czyli człowieka, który żyje z majątku i już nie pracuje. [98](https://www.digitale-sammlungen.de/de/view/bsb10486509?page=277) Możliwe, że to dawny nauczyciel, ale urzędowa gazeta tego nie napisała.
 
 ### Zające w aptece
 
 Na listopad 1840 roku zapowiedziano licytację prawa do polowania na polach ośmiu wsi, także Brzeźna. Miała się odbyć o drugiej po południu w aptece w Człuchowie. Ogłoszenie potem wycofano. [19](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=771)
 
 Zimą 1896 roku polowano u Ristaua. Ośmiu strzelców położyło 46 zajęcy. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_025_257426)
+
+### Pieniądze za przeprowadzkę na pola
+
+Kiedy wieś dzieliła wspólne grunty, część gospodarzy przenosiła się z domami na swoje pola. Takie nowe zagrody nazywano wybudowaniami. Urząd w Kwidzynie do tego zachęcał. Tłumaczył, że na wspólnej ziemi nie da się dobrze gospodarować. [96](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
+
+W lutym 1846 roku ogłosił listę wsi, w których rok wcześniej gospodarze dostali za to pieniądze. Jest na niej Brzeźno. Inni mieli brać z nich przykład. [96](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) Ilu ich było i ile dostali, nie wiemy. W druku stoi samo „Briesen” w urzędzie człuchowskim. To najpewniej nasza wieś, a nie Brzeźno Szlacheckie, bo mowa o dawnych chłopach królewskich.
 
 ### Dwaj doktorzy
 
@@ -164,6 +170,16 @@ Kółko rolnicze prowadził Albert Biederstedt, ojciec doktora Augusta. Zimą 18
 
 W lutym 1897 roku gospodarz B. usłyszał w nocy, że pies długo szczeka. Myślał, że to złodzieje. Wyszedł na podwórze, potem na drogę. Nikogo nie było. Kiedy wracał, przy bramie stał jakiś człowiek. Gospodarz podszedł, żeby zobaczyć, kto to, i wtedy padł strzał. Trafił go w lewe przedramię. Kto strzelał, nie ustalono. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_040_264015) Miesiąc później ścigano za usiłowanie zabójstwa dwudziestosześcioletniego syna innego gospodarza ze wsi. Możliwe, że chodziło o tę samą sprawę. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064)
 
+### Datek dla badacza pogody
+
+W styczniu 1897 roku gazeta z Grudziądza napisała, że Rudolf Falb jest sparaliżowany i nie ma z czego żyć. Nazwała go znanym badaczem pogody. Zarabiał pisaniem i wykładami. Gazeta zaczęła zbierać dla niego pieniądze. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n2)
+
+W kwietniu zbiórkę zamknięto. Wśród ostatnich wpłat było 1,75 marki od kogoś, kto podpisał się „G. Sp.”, z Brzeźna koło Chojnic. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_090_264451/page/n2) Dziesięć lat wcześniej uczył tu Gustav Spielmann. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) Inicjały pasują, więc możliwe, że to on. Pewności nie ma.
+
+![„G. Sp. Dt. Briesen bei Konitz”](assets/u_falb1897.webp)
+
+Po polsku: G. Sp. z Brzeźna koło Chojnic. Koniec zbiórki dla Rudolfa Falba. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_090_264451/page/n2)
+
 ### Kobieta z dzbankiem
 
 7 sierpnia 1899 roku kobieta z Brzeźna wracała z Chojnic. Spóźniła się. Pociąg już ruszał, kolejarze i ludzie na peronie krzyczeli, a ona jednym susem wskoczyła na stopień. Na lewej ręce niosła wielki dzbanek. Ktoś ją ściągnął, żeby nie uderzyła o słup latarni, i wpadła między szyny. Nad nią przejeżdżały wagony. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
@@ -200,11 +216,17 @@ Na jego korzyść zeznawali ludzie z okolicy. Gospodarz Behnke z Brzeźna, kt�
 
 27 listopada 1900 roku po południu zapalił się dom gospodarza Rudena. Miał słomiany dach. Słomą kryte były też jego inne budynki. Wiatr wiał w dobrą stronę, a ludzie szybko pomogli. Spłonął tylko dom. Uratowano sąsiednie zagrody, bydło i część mebli. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n4)
 
+### Majątek na licytacji
+
+Na 19 października 1901 roku sąd w Człuchowie wyznaczył licytację majątku w Brzeźnie. Miał około 158 hektarów. [101](https://www.digitale-sammlungen.de/de/view/bsb12059163?page=10) Do kogo należał i czy go wtedy sprzedano, nie wiemy.
+
+Podobne ogłoszenie było już wcześniej. Na 7 stycznia 1858 roku ten sam sąd zapowiedział przymusową sprzedaż ziemi Triesta. Zapisano go jako właściciela majątku. Wyceniono ją na 8855 talarów. [97](https://www.digitale-sammlungen.de/de/view/bsb10486472?page=1298) Czy to była ta sama ziemia, nie wiemy.
+
 ### Tysiąc podniebień
 
 3 lipca 1905 roku na majątku w Brzeźnie urodził się Wilhelm Müller, syn właściciela. Tu się wychował. Uczył się prawa i zdał pierwszy egzamin państwowy. W 1931 roku zaczął od nowa i poszedł na stomatologię. Do pracy doktorskiej posłużyły mu pomiary podniebień tysiąca pacjentów. Doktorem został 11 grudnia 1935 roku. [88](https://archive.org/details/IA40153712_0395/page/n24) Co robił później, nie wiemy.
 
-W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy.
+W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy. W październiku 1914 roku jako właściciel ziemski z Brzeźna jest w spisie telefonów J. Woytalewicz. [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n190) Czy miał ten sam majątek, nie wiemy.
 
 ### Język polski
 
@@ -253,6 +275,10 @@ Notatka z bawarskiej gazety. [62](https://www.digitale-sammlungen.de/de/view/bs
 ### Straż jedzie do sąsiadów
 
 We wrześniu 1936 roku paliło się gospodarstwo po polskiej stronie, niedaleko granicy. Pomogli także strażacy z Brzeźna. Dom ocalał, chociaż brakowało wody. [63](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990) [64](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74353264)
+
+### Własna centrala
+
+W 1942 roku Brzeźno miało własną centralę telefoniczną. W książce jest przy niej czternaście wpisów. Zadzwonić można było do kolei, żandarmerii i celników. Pozostałe telefony mieli głównie rolnicy. Dwa były na polach [Rychnów](https://adamzorib.github.io/rychnowy/#pieklo), jeden w [Nieżywięciu](https://adamzorib.github.io/niezywiec/). Wśród rolników jest Woytalewicz, a to nazwisko było w spisie już w 1914 roku. [103](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310) [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n190)
 
 ### Rok 1945
 
@@ -322,9 +348,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 II 1845** — Drugi list. Redmann znów nie dotarł. [18](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=128)
 
+**24 II 1846** — Urząd ogłasza, kto dostał pieniądze za przeprowadzkę na pola. Na liście jest najpewniej i Brzeźno. [96](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167)
+
 **24 IX 1857** — Rodzi się August Biederstedt, lekarz. [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30)
 
 **25 XI 1857** — Rodzi się Albert Trabandt, filolog. [32](https://archive.org/details/kpbc.umk.pl.408_graudenz_XXXVIII_jahresbericht_1904_209444)
+
+**7 I 1858** — Termin przymusowej sprzedaży ziemi Triesta. [97](https://www.digitale-sammlungen.de/de/view/bsb10486472?page=1298)
 
 **VIII 1870** — Na wojnie z Francją ginie sierżant Bartmann. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604692)
 
@@ -338,6 +368,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1897** — Strzał przy bramie. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_040_264015)
 
+**IV 1897** — Gazeta wymienia wpłatę z Brzeźna: 1,75 marki dla chorego Rudolfa Falba. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_090_264451/page/n2)
+
 **I 1899** — Ottoshof na sprzedaż. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750/page/n4)
 
 **7 VIII 1899** — Kobieta i dzbanek pod pociągiem. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
@@ -345,6 +377,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 VI 1900** — August Kath wchodzi z tłumem do ratusza w Chojnicach. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2)
 
 **27 XI 1900** — Płonie dom gospodarza Rudena. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n4)
+
+**19 X 1901** — Termin licytacji majątku. [101](https://www.digitale-sammlungen.de/de/view/bsb12059163?page=10)
 
 **3 VII 1905** — Na majątku rodzi się Wilhelm Müller, późniejszy doktor stomatologii. [88](https://archive.org/details/IA40153712_0395/page/n24)
 
@@ -365,6 +399,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1932** — Wyrok na robotnika Schirka. [62](https://www.digitale-sammlungen.de/de/view/bsb00011779?page=796)
 
 **IX 1936** — Strażacy pomagają po polskiej stronie. [63](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
+
+**1942** — Centrala w Brzeźnie ma w książce czternaście wpisów. [103](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310)
 
 **31 VII 1947** — Urzędowa nazwa Brzeźno. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090)
 
@@ -823,6 +859,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 13: Kgl. Briesen, wyznanie ewangelickie, jedna posada nauczyciela. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+96. [Amtsblatt der Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=167) · DE  
+   Ogłoszenie z 24 lutego 1846: wsie, w których gospodarze dostali wsparcie na przeniesienie się na wybudowania — Odczyt ze skanu · XII 2026
+
+97. [Königlich Preußischer Staats-Anzeiger, 1857](https://www.digitale-sammlungen.de/de/view/bsb10486472?page=1298) · DE  
+   Ogłoszenie sądu w Człuchowie z 19 czerwca 1857: przymusowa sprzedaż gruntu nr 28, 8855 talarów — Odczyt ze skanu · XII 2026
+
+98. [Königlich Preußischer Staats-Anzeiger, 19 I 1869](https://www.digitale-sammlungen.de/de/view/bsb10486509?page=277) · DE  
+   Dobrindt z Königlich Briesen w powiecie człuchowskim dostaje Powszechną Odznakę Honorową — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 14, 17 I 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n2) · DE  
+   Rudolf Falb sparaliżowany, gazeta zaczyna zbiórkę — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 90, 16 IV 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_090_264451/page/n2) · DE  
+   Koniec zbiórki dla Falba, ostatni darczyńcy, wśród nich „G. Sp. Dt. Briesen” — Odczyt ze skanu · XII 2026
+
+101. [„Die Domäne”, 1901](https://www.digitale-sammlungen.de/de/view/bsb12059163?page=10) · DE  
+   Zapowiedź licytacji majątku Dt.-Briesen, około 158 hektarów, 19 października w sądzie w Człuchowie — Odczyt ze skanu · XII 2026
+
+102. [Spis abonentów telefonicznych okręgów Bydgoszcz, Gdańsk, Gąbin, Królewiec i Koszalin, październik 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n190) · DE  
+   Centrala Konitz: Woytalewicz, J., właściciel ziemski, Dt.-Briesen, numer 112 — Odczyt ze skanu · XII 2026
+
+103. [Reichstelefonbuch, 1942, tom 2 (Berlin–Dotterwies), s. 1273, hasło „Deutsch Briesen”](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310) · DE  
+   Czternaście wpisów centrali Deutsch Briesen — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
