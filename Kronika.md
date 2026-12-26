@@ -198,15 +198,9 @@ Próbowała się wyczołgać, ale gdy udało jej się wstać, pociągu już nie 
 
 Koniec jednej szpalty i początek następnej. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
 
-### Świadek ma piętnaście lat
-
-W marcu 1900 roku zamordowano w Chojnicach gimnazjalistę Ernsta Wintera, syna budowniczego z [Przechlewa](https://adamzorib.github.io/przechlewo/#szyby). Antysemici rozpuścili kłamstwo, że zabili go Żydzi. Doszło do zamieszek. [77](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) W lutym 1901 roku sądzono Moritza Lewy’ego. Nie o morderstwo, lecz o to, że pod przysięgą powiedział, że Wintera nie znał. [52](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248)
-
-Zeznawał też piętnastoletni uczeń z Brzeźna, Erich Bennewitz. Mieszkał na stancji w tym samym domu co Winter. Lewy’ego znał, bo ten raz przyjechał do jego ojca w sprawie bydła. „Kupił?” „Nie, nic nie kupił”. Chłopiec twierdził, że widział obu razem w drzwiach. [52](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248) To zeznanie z miasta, w którym szczuto na Żydów. Sąd skazał jednak Lewy’ego za krzywoprzysięstwo. Proces i wyrok budziły ostry spór, bo takie zeznania niczego nie dowodziły. W sprawie samego zabójstwa śledztwo nie potwierdziło podejrzeń wobec rodziny Lewych. Mordercy nigdy nie wykryto. [77](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
-
 ### „Mnie zna każdy”
 
-Po śmierci gimnazjalisty Wintera antysemici wywołali w Chojnicach zamieszki. [77](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) 10 czerwca 1900 roku wybijano tam szyby w synagodze i u żydowskich kupców. Policja zatrzymała robotnika, który miał krzyczeć „Hepp Hepp”, stare hasło przeciw Żydom. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513947/page/n2) Pod ratuszem zebrał się tłum. Jeden ze świadków słyszał, jak August Kath, gospodarz z Brzeźna, mówił: „Muszę tego człowieka wydostać, wtedy wszystko będzie dobrze”. Drugi burmistrz widział Katha na czele ludzi, którzy weszli do ratusza. Spytał go o nazwisko. „Jestem gospodarz Kath z Brzeźna, mnie zna każdy”. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2)
+W marcu 1900 roku zamordowano w Chojnicach gimnazjalistę Ernsta Wintera, syna budowniczego z [Przechlewa](https://adamzorib.github.io/przechlewo/#szyby). Antysemici rozpuścili kłamstwo, że zabili go Żydzi. Doszło do zamieszek. [77](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) 10 czerwca 1900 roku wybijano tam szyby w synagodze i u żydowskich kupców. Policja zatrzymała robotnika, który miał krzyczeć „Hepp Hepp”, stare hasło przeciw Żydom. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513947/page/n2) Pod ratuszem zebrał się tłum. Jeden ze świadków słyszał, jak August Kath, gospodarz z Brzeźna, mówił: „Muszę tego człowieka wydostać, wtedy wszystko będzie dobrze”. Drugi burmistrz widział Katha na czele ludzi, którzy weszli do ratusza. Spytał go o nazwisko. „Jestem gospodarz Kath z Brzeźna, mnie zna każdy”. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2)
 
 ![„Mich kennt Jedermann”](assets/kath1900.webp)
 
@@ -219,6 +213,12 @@ Na jego korzyść zeznawali ludzie z okolicy. Gospodarz Behnke z Brzeźna, kt�
 ### Ogień pod strzechą
 
 27 listopada 1900 roku po południu zapalił się dom gospodarza Rudena. Miał słomiany dach. Słomą kryte były też jego inne budynki. Wiatr wiał w dobrą stronę, a ludzie szybko pomogli. Spłonął tylko dom. Uratowano sąsiednie zagrody, bydło i część mebli. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n4)
+
+### Świadek ma piętnaście lat
+
+W lutym 1901 roku sądzono w Chojnicach Moritza Lewy’ego. Nie o zabójstwo Wintera, lecz o to, że pod przysięgą powiedział, że Wintera nie znał. [52](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248)
+
+Zeznawał też piętnastoletni uczeń z Brzeźna, Erich Bennewitz. Mieszkał na stancji w tym samym domu co Winter. Lewy’ego znał, bo ten raz przyjechał do jego ojca w sprawie bydła. „Kupił?” „Nie, nic nie kupił”. Chłopiec twierdził, że widział obu razem w drzwiach. [52](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248) To zeznanie z miasta, w którym szczuto na Żydów. Sąd skazał jednak Lewy’ego za krzywoprzysięstwo. Proces i wyrok budziły ostry spór, bo takie zeznania niczego nie dowodziły. W sprawie samego zabójstwa śledztwo nie potwierdziło podejrzeń wobec rodziny Lewych. Mordercy nigdy nie wykryto. [77](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
 
 ### Majątek na licytacji
 
@@ -236,7 +236,7 @@ Kasa nie przetrwała nawet półtora roku. 27 września 1904 roku członkowie p
 
 3 lipca 1905 roku na majątku w Brzeźnie urodził się Wilhelm Müller, syn właściciela. Tu się wychował. Uczył się prawa i zdał pierwszy egzamin państwowy. W 1931 roku zaczął od nowa i poszedł na stomatologię. Do pracy doktorskiej posłużyły mu pomiary podniebień tysiąca pacjentów. Doktorem został 11 grudnia 1935 roku. [88](https://archive.org/details/IA40153712_0395/page/n24) Co robił później, nie wiemy.
 
-W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy. W październiku 1914 roku jako właściciel ziemski z Brzeźna jest w spisie telefonów J. Woytalewicz. [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n190) Czy miał ten sam majątek, nie wiemy.
+W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy. W maju 1903 roku właścicielem majątku w Brzeźnie był Julius Riewolt. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23) Albo majątek szybko zmieniał właścicieli, albo we wsi było ich kilka. W październiku 1914 roku jako właściciel ziemski z Brzeźna jest w spisie telefonów J. Woytalewicz. [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n190) Czy miał ten sam majątek, nie wiemy.
 
 Woytalewicz miał tu ziemię już wcześniej. We wrześniu 1910 roku ogłosił, że sprzedaje resztę swojego gospodarstwa: 103 morgi z sadem, za 56 000 marek. Dom polecał na mleczarnię, bo we wsi żadnej nie było. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HFYGA4RA7U6QPM5UL2P4YWU4LEH3GZX?issuepage=16) W listopadzie 1920 roku Johann Woytalewicz z Brzeźna, najpewniej ten sam, był w zarządzie rolniczej spółdzielni w Człuchowie. Razem kupowała ona towary i sprzedawała plony. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WP4WCODHQ4ICUIV65D7TTVWZMBKJEPGB?issuepage=31)
 
@@ -316,7 +316,7 @@ W 1942 roku Brzeźno miało własną centralę telefoniczną. W książce jes
 
 ### Rok 1945
 
-Sąsiednie Rychnowy Armia Czerwona zajęła 26 lutego 1945 roku. [76](https://adamzorib.github.io/rychnowy/) O samym Brzeźnie nie znaleźliśmy żadnej relacji. Jeśli ktoś ją ma, prosimy o wiadomość.
+Sąsiednie Rychnowy Armia Czerwona zajęła 26 lutego 1945 roku. [76](https://adamzorib.github.io/rychnowy/) Człuchów zajęto w nocy z 26 na 27 lutego albo trochę wcześniej. Źródła [nie są zgodne](https://adamzorib.github.io/czluchow/#front1945). Brzeźna nie ma w kalendarzu walk, który gazeta wydrukowała w 1970 roku. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) O samym Brzeźnie nie znaleźliśmy żadnej relacji. Jeśli ktoś ją ma, prosimy o wiadomość.
 
 ## Od 1945 · „A teraz wszystko się odwróciło”
 
@@ -427,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 VI 1900** — August Kath wchodzi z tłumem do ratusza w Chojnicach. [86](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513949/page/n2)
 
 **27 XI 1900** — Płonie dom gospodarza Rudena. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n4)
+
+**II 1901** — Uczeń z Brzeźna zeznaje w procesie Moritza Lewy’ego. [52](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248)
 
 **19 X 1901** — Termin licytacji majątku. [101](https://www.digitale-sammlungen.de/de/view/bsb12059163?page=10)
 
@@ -1015,6 +1017,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [Deutscher Reichsanzeiger, 27 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WP4WCODHQ4ICUIV65D7TTVWZMBKJEPGB?issuepage=31) · DE  
    S. 31: rolnicza spółdzielnia zakupu i sprzedaży w Człuchowie. — Odczyt ze skanu · XII 2026
+
+124. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku. 26 lutego: Kiełpin. 27 lutego: Człuchów. Brzeźna nie ma. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
