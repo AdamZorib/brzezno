@@ -180,6 +180,12 @@ W kwietniu zbiórkę zamknięto. Wśród ostatnich wpłat było 1,75 marki od k
 
 Po polsku: G. Sp. z Brzeźna koło Chojnic. Koniec zbiórki dla Rudolfa Falba. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_090_264451/page/n2)
 
+### Większa wieś chodzi do mniejszej
+
+W 1890 roku głosowało się w Brzeźnie, które miało 302 mieszkańców. Musieli tu przychodzić ludzie z dwa razy większego Nieżywięcia. W proteście wyborczym zapytano, dlaczego nie odwrotnie. [50](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) Skarżyli się zwolennicy liberała, który przegrał. Komisja parlamentu zaproponowała jednak uznać wybór za ważny. [94](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Po wyborach z jesieni 1898 roku skargę powtórzono. Do Brzeźna przydzielono wtedy też Rychnowy, jeszcze większe. Skarżący twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [51](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+Skargi były już wcześniej. Jesienią 1876 roku, przed wyborami do sejmu pruskiego, ktoś z powiatu napisał do gazety, że Brzeźno i Nieżywięć leżą blisko siebie i razem byłyby dobrym okręgiem. Tymczasem 268 mieszkańców Brzeźna przydzielono do [Kołdowa](https://adamzorib.github.io/koldowo/). Żeby zagłosować, trzeba było przejść przez obcy okręg i całe miasto Człuchów. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
+
 ### Kobieta z dzbankiem
 
 7 sierpnia 1899 roku kobieta z Brzeźna wracała z Chojnic. Spóźniła się. Pociąg już ruszał, kolejarze i ludzie na peronie krzyczeli, a ona jednym susem wskoczyła na stopień. Na lewej ręce niosła wielki dzbanek. Ktoś ją ściągnął, żeby nie uderzyła o słup latarni, i wpadła między szyny. Nad nią przejeżdżały wagony. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
@@ -189,12 +195,6 @@ Próbowała się wyczołgać, ale gdy udało jej się wstać, pociągu już nie 
 ![„Nawet dzbanek był cały”](assets/dzbanek1899.webp)
 
 Koniec jednej szpalty i początek następnej. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
-
-### Większa wieś chodzi do mniejszej
-
-W 1890 roku głosowało się w Brzeźnie, które miało 302 mieszkańców. Musieli tu przychodzić ludzie z dwa razy większego Nieżywięcia. W proteście wyborczym zapytano, dlaczego nie odwrotnie. [50](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) Skarżyli się zwolennicy liberała, który przegrał. Komisja parlamentu zaproponowała jednak uznać wybór za ważny. [94](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Po wyborach z jesieni 1898 roku skargę powtórzono. Do Brzeźna przydzielono wtedy też Rychnowy, jeszcze większe. Skarżący twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [51](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
-
-Skargi były już wcześniej. Jesienią 1876 roku, przed wyborami do sejmu pruskiego, ktoś z powiatu napisał do gazety, że Brzeźno i Nieżywięć leżą blisko siebie i razem byłyby dobrym okręgiem. Tymczasem 268 mieszkańców Brzeźna przydzielono do [Kołdowa](https://adamzorib.github.io/koldowo/). Żeby zagłosować, trzeba było przejść przez obcy okręg i całe miasto Człuchów. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
 
 ### Świadek ma piętnaście lat
 
