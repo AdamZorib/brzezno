@@ -288,7 +288,7 @@ Sąsiednie Rychnowy Armia Czerwona zajęła 26 lutego 1945 roku. [76](https://a
 
 ### Trzydzieści siedem rodzin
 
-We wrześniu 1947 roku mieszkały tu 34 rodziny polskie i trzy ukraińskie. [66](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Kilka tygodni wcześniej ogłoszono urzędowo nazwę Brzeźno. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) W 1952 roku chłopi założyli spółdzielnię produkcyjną, czyli wspólne gospodarstwo. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66997) W 1970 roku rolnicy prosili, żeby znów otworzyć punkt skupu mleka. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70602)
+We wrześniu 1947 roku mieszkały tu 34 rodziny polskie i trzy ukraińskie. [66](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Kilka tygodni wcześniej ogłoszono urzędowo nazwę Brzeźno. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) W 1952 roku chłopi założyli spółdzielnię produkcyjną, czyli wspólne gospodarstwo. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66997) W 1954 roku wieś znalazła się w jednej gromadzie, czyli małej gminie, z Rychnowami i Nieżywięciem. [104](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W 1970 roku rolnicy prosili, żeby znów otworzyć punkt skupu mleka. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70602) W grudniu 1982 roku działacz spółdzielni mleczarskiej opowiadał gazecie, że w Brzeźnie „stale były kłótnie przy skupie mleka”. Mówił, że jeden z członków rady spółdzielni zaprowadził spokój. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
 
 ### Kościół po 166 latach
 
@@ -297,6 +297,10 @@ We wrześniu 1947 roku mieszkały tu 34 rodziny polskie i trzy ukraińskie. [6
 ### Droga z bombą
 
 Przez dziesiątki lat rolnicy z Brzeźna i Rychnów jeździli polną drogą po niemieckiej bombie lotniczej. W maju 2004 roku zabrali ją saperzy. Policja mówiła, że mogła być widoczna już od kilku lat. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+### Czy pociąg zostanie
+
+W lipcu 2004 roku gazeta ostrzegała, że w grudniu może zniknąć linia Chojnice–Szczecinek. Urząd marszałkowski w Szczecinie nie miał pieniędzy, żeby do niej dopłacać. Mieszkańcy Brzeźna i czterech innych miejscowości mogli stracić dojazd do pracy i szkoły. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78242) Linia została. Wiosną 2010 roku na stacji w Brzeźnie stawały codziennie po cztery pociągi w każdą stronę. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626) Więcej w kronice [Biskupnicy](https://adamzorib.github.io/biskupnica/).
 
 ### Chleb z Chojnic
 
@@ -309,6 +313,16 @@ Na południowym skraju wsi, wśród pól, jest dawny niemiecki cmentarz. W 1992
 We wrześniu 2006 roku stanął na nim krzyż. Zapłacili za niego mieszkańcy. Proboszcz Franciszek Sowiźrał przypomniał, że odprawił tu nabożeństwo już w 1985 roku. Wytykano mu wtedy, że modli się za tych, którzy mordowali Polaków. „Może ci, którzy są tu pochowani, nie patrzyli źle na polskość tej ziemi?”, odpowiadał. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) „A teraz wszystko się odwróciło”, powiedział. Ci, którzy wtedy nie chcieli pojednania, „pierwsi spojrzeli na Zachód”. Dodał, że modlitwa za zmarłych nie oznacza poparcia dla zła. Parafia nie chciała jednak przejąć cmentarza. Nie miała na to pieniędzy. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
 
 Na zdjęciach z listopada 2026 roku widać między drzewami nagrobek Berthy Günther z domu Sieratzki, urodzonej w 1868 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+### Jeden pas asfaltu
+
+Wiosną 2010 roku droga z dawnej berlinki do Brzeźna miała jeden pas asfaltu. Drugi był gruntowym poboczem. Radna mówiła, że asfalt zniszczyły ciężarówki, które budowały obwodnicę Chojnic. Ostatniej zimy wieś była kilka razy „odcięta od świata”. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
+
+W sołectwie, czyli we wsi i na osiedlu po dawnym PGR, było zameldowanych 258 osób. Rolników można było „policzyć na palcach jednej ręki”. Na zakupy i do lekarza jeździło się do Chojnic, bo są bliżej. Do Człuchowa tylko po sprawy urzędowe. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
+
+Grupa młodych z Brzeźna zdobyła około dziesięciu tysięcy złotych na wiatę za świetlicą. Całość kosztowała ponad dwadzieścia tysięcy. Resztę zebrano na „Dniu ziemniaka” i od sponsorów. Obok powstał plac zabaw. O pieniądze na oczyszczenie stawu proszono trzeci rok, na razie bez skutku. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
+
+We wrześniu 2010 roku gotowa była inna droga, z Brzeźna do tego osiedla. Dostała ponad kilometr nowego asfaltu i była „gładka jak dywan”. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643)
 
 ### Prosto do Chojnic
 
@@ -408,11 +422,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1952** — Spółdzielnia produkcyjna. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66997)
 
+**1954** — Brzeźno w gromadzie Rychnowy. [104](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
+**XII 1982** — Gazeta o dawnych kłótniach przy skupie mleka. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
+
 **20 V 1984** — Poświęcenie nowego kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
 
 **V 2004** — Saperzy zabierają bombę z drogi. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
+**VII 2004** — Zapowiedź likwidacji linii kolejowej. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78242)
+
 **IX 2006** — Krzyż na dawnym cmentarzu. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+**IX 2010** — Gazeta pisze o nowym asfalcie z Brzeźna do osiedla. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643)
 
 ## Liczby, nazwy, osoby
 
@@ -883,6 +905,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Reichstelefonbuch, 1942, tom 2 (Berlin–Dotterwies), s. 1273, hasło „Deutsch Briesen”](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310) · DE  
    Czternaście wpisów centrali Deutsch Briesen — Odczyt ze skanu · XII 2026
+
+104. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, podział na gromady, 1954](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   Obraz 3: gromada Rychnowy z Rychnów, Nieżywięcia i Brzeźna. — Odczyt ze skanu · XII 2026
+
+105. [Głos Pomorza, 8 XII 1982, nr 242 (9494)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724) · PL  
+   S. 6: rozmowa z działaczem Okręgowej Spółdzielni Mleczarskiej o skupie mleka, także w Brzeźnie Człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 VII 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78242) · PL  
+   S. 3: zapowiedź likwidacji linii Chojnice–Szczecinek od grudnia. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626) · PL  
+   S. 6: cała strona o sołectwie Brzeźno, rozmowa z sołtys i radną. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) · PL  
+   S. 2: nowy asfalt z Brzeźna do osiedla, 278 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
