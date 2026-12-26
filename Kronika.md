@@ -18,15 +18,13 @@ Wśród świadków byli mistrz rybacki Lycot, Jan z Frankenfortu, który zarzą
 
 55 łanów dla wsi i cztery dla kościoła. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-### Zamek dolicza
+### Pole za brakujące łany
 
 W 1352 roku okazało się, że ziemi jest mniej, niż zapisano. Brakowało trzech i pół łanu. Zamek też na tym tracił, bo co roku przepadał mu czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 5 kwietnia 1352 roku, w Wielki Czwartek, komtur Ludolf Hake dał wsi w zamian osobne pole. Zaczynało się tam, gdzie stykają się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/). Dalej granica szła do drogi, „którą chodzi się do miasta Chojnice”, potem blisko niej aż do ziemi [Kiełpina](https://adamzorib.github.io/kielpin/), a stamtąd wzdłuż Czarnoszyc z powrotem. Z polem wieś dostała na zawsze las, wodę i pastwisko. Komtur napisał też, po co to robi: chciał, żeby zamek dostawał ze wsi pełny czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 To daleko, ponad pięć kilometrów od Brzeźna. Właśnie między tymi trzema wsiami leżał później Ottoshof. Jeszcze w 1905 roku liczono go do Brzeźna, choć od wsi oddzielały go pola Rychnów. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Najpewniej to ten sam kawałek ziemi, ponad pięćset lat później.
-
-W styczniu 1899 roku Ottoshof zaproponowano na sprzedaż lasom państwowym. Miał prawie 148 hektarów, głównie lekkiej ziemi. Gmina Brzeźno zgodziła się go odłączyć. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750/page/n4) Czy lasy go kupiły, nie wiemy. W spisie z 1905 roku nadal należał do wsi. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 ![Pole w zamian za brakujące łany](assets/pole1352.webp)
 
@@ -38,7 +36,7 @@ Dwa fragmenty z sąsiednich stron. W dolnym fragmencie, w siódmym wierszu, g
 
 W 1570 roku starosta oddał kościół w Brzeźnie, razem z kilkoma innymi, luterańskiemu kaznodziei z Człuchowa. Kazania głosił tu i w [Jęcznikach](https://adamzorib.github.io/jeczniki/) Joachim Manzeke. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W tym samym czasie spisano w Brzeźnie 51 łanów, karczmę, jednego rzemieślnika i jednego zagrodnika. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up)
 
-### Tylko w jednym młynie
+### Tylko u młynarza Bonina
 
 Nad jeziorem Mankowo koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/) woda przerwała groblę. Młyn prawie trzy lata leżał w gruzach. W 1609 roku [starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) pozwolił młynarzowi Janowi Boninowi postawić go od nowa. Żeby młynarz miał z czego płacić, chłopi z Brzeźna i trzech innych wsi musieli mleć tutaj albo w jego drugim młynie w Wierzchowie i „nigdzie indziej”. Gdzie, wybierał młynarz. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -84,7 +82,7 @@ Mapa Schröttera. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroet
 
 ### Koniec świętego Wawrzyńca
 
-W 1818 roku na rozkaz władz rozebrano kościół świętego Wawrzyńca. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Dziesięć lat później rozwiązano gminę kościelną. Jej pieniądze, 520 talarów, przeszły do [Debrzna](https://adamzorib.github.io/debrzno/). [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Następny kościół stanął we wsi dopiero po 166 latach.
+W 1818 roku na rozkaz władz rozebrano kościół świętego Wawrzyńca. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html) [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Dziesięć lat później rozwiązano gminę kościelną. Jej pieniądze, 520 talarów, przeszły do [Debrzna](https://adamzorib.github.io/debrzno/). [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339) Następny kościół stanął we wsi dopiero w 1984 roku.
 
 ### Książka z Królewca
 
@@ -128,11 +126,13 @@ August opisał człowieka, który miał narządy po odwrotnej stronie ciała. Zo
 
 W całej wsi mieszkało wtedy około 250 osób. [22](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Czy chłopcy się przyjaźnili, nie wiemy.
 
+### Ziemia Triesta
+
+Na 7 stycznia 1858 roku sąd w Człuchowie zapowiedział przymusową sprzedaż ziemi Triesta w Brzeźnie. Zapisano go jako właściciela majątku. Wyceniono ją na 8855 talarów. [97](https://www.digitale-sammlungen.de/de/view/bsb10486472?page=1298) Czy to ta sama ziemia, którą licytowano w 1901 roku, nie wiemy.
+
 ### Sierżant Bartmann
 
 W sierpniu 1870 roku zginął na wojnie z Francją sierżant Wilhelm August Bartmann z Brzeźna. Rannych z tej samej listy przewieziono do szpitala w Wörth. Najpewniej padł więc w bitwie pod tym miasteczkiem, 6 sierpnia. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604692)
-
-W 1915 roku toruńska gazeta pisała o synu krawca Günthera z Brzeźna. Dostał Krzyż Żelazny i od razu stopień podporucznika. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_143_169025)
 
 ## 1871–1918 · Pociąg staje w Brzeźnie
 
@@ -160,7 +160,7 @@ U góry gazeta o prośbie wsi, u dołu urzędowa zmiana nazwy przystanku. [38
 
 Z Brzeźna mogła ruszać jeszcze jedna kolej. W marcu 1896 roku komisja chciała, żeby zaczynała się tu nowa linia przez północno-wschodnią część powiatu. [Człuchów](https://adamzorib.github.io/czluchow/) zaprotestował i tor poprowadzono z miasta. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
-Kolej przydawała się od razu. W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do załadunku. [44](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) Wdowa Auguste Gast sprzedawała 113 hektarów i w ogłoszeniu podkreśliła, że przystanek jest tuż przy wsi. Chciała 78 000 marek, dostała 70 200. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497) Na miejsce do załadunku wieś czekała do 1912 roku. Od 1 października przystanek miał być stacją czwartej klasy. Można było odtąd wysyłać całe wagony, także ze zwierzętami. Nie przyjmowano tylko materiałów wybuchowych i rzeczy, do których potrzebna była rampa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FGIJBDL7UDLR4VSGUZZV3VK7B4UG7ZRF?issuepage=24)
+W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do załadunku. [44](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) Wdowa Auguste Gast sprzedawała 113 hektarów i w ogłoszeniu podkreśliła, że przystanek jest tuż przy wsi. Chciała 78 000 marek, dostała 70 200. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497) Na miejsce do załadunku wieś czekała do 1912 roku. Od 1 października przystanek miał być stacją czwartej klasy. Można było odtąd wysyłać całe wagony, także ze zwierzętami. Nie przyjmowano tylko materiałów wybuchowych i rzeczy, do których potrzebna była rampa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FGIJBDL7UDLR4VSGUZZV3VK7B4UG7ZRF?issuepage=24)
 
 ### Wapno na groch
 
@@ -184,9 +184,13 @@ Po polsku: G. Sp. z Brzeźna koło Chojnic. Koniec zbiórki dla Rudolfa Falba. 
 
 ### Większa wieś chodzi do mniejszej
 
-W 1890 roku głosowało się w Brzeźnie, które miało 302 mieszkańców. Musieli tu przychodzić ludzie z dwa razy większego Nieżywięcia. W proteście wyborczym zapytano, dlaczego nie odwrotnie. [50](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) Skarżyli się zwolennicy liberała, który przegrał. Komisja parlamentu zaproponowała jednak uznać wybór za ważny. [94](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Po wyborach z jesieni 1898 roku skargę powtórzono. Do Brzeźna przydzielono wtedy też Rychnowy, jeszcze większe. Skarżący twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [51](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+Jesienią 1876 roku, przed wyborami do sejmu pruskiego, ktoś z powiatu napisał do gazety, że Brzeźno i Nieżywięć leżą blisko siebie i razem byłyby dobrym okręgiem. Tymczasem 268 mieszkańców Brzeźna przydzielono do [Kołdowa](https://adamzorib.github.io/koldowo/). Żeby zagłosować, trzeba było przejść przez obcy okręg i całe miasto Człuchów. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
 
-Skargi były już wcześniej. Jesienią 1876 roku, przed wyborami do sejmu pruskiego, ktoś z powiatu napisał do gazety, że Brzeźno i Nieżywięć leżą blisko siebie i razem byłyby dobrym okręgiem. Tymczasem 268 mieszkańców Brzeźna przydzielono do [Kołdowa](https://adamzorib.github.io/koldowo/). Żeby zagłosować, trzeba było przejść przez obcy okręg i całe miasto Człuchów. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
+W 1890 roku głosowało się już w Brzeźnie, które miało 302 mieszkańców. Musieli tu przychodzić ludzie z dwa razy większego Nieżywięcia. W proteście wyborczym zapytano, dlaczego nie odwrotnie. [50](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) Skarżyli się zwolennicy liberała, który przegrał. Komisja parlamentu zaproponowała jednak uznać wybór za ważny. [94](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Po wyborach z jesieni 1898 roku skargę powtórzono. Do Brzeźna przydzielono wtedy też Rychnowy, jeszcze większe. Skarżący twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [51](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+### Ottoshof na sprzedaż
+
+W styczniu 1899 roku zaproponowano lasom państwowym kupno Ottoshofu. Leżał najpewniej na polu, które wieś dostała w 1352 roku. Miał prawie 148 hektarów, głównie lekkiej ziemi. Gmina Brzeźno zgodziła się go odłączyć. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750/page/n4) Czy lasy go kupiły, nie wiemy. W spisie z 1905 roku nadal należał do wsi. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 ### Kobieta z dzbankiem
 
@@ -224,21 +228,15 @@ Zeznawał też piętnastoletni uczeń z Brzeźna, Erich Bennewitz. Mieszkał na
 
 Na 19 października 1901 roku sąd w Człuchowie wyznaczył licytację majątku w Brzeźnie. Miał około 158 hektarów. [101](https://www.digitale-sammlungen.de/de/view/bsb12059163?page=10) Do kogo należał i czy go wtedy sprzedano, nie wiemy.
 
-Podobne ogłoszenie było już wcześniej. Na 7 stycznia 1858 roku ten sam sąd zapowiedział przymusową sprzedaż ziemi Triesta. Zapisano go jako właściciela majątku. Wyceniono ją na 8855 talarów. [97](https://www.digitale-sammlungen.de/de/view/bsb10486472?page=1298) Czy to była ta sama ziemia, nie wiemy.
-
 ### Kasa na szesnaście miesięcy
 
 18 maja 1903 roku spisano statut kasy oszczędności i pożyczek w Brzeźnie. Miała też tanio kupować to, co potrzebne w gospodarstwach, i dobrze sprzedawać plony. Kierował nią Julius Riewolt, właściciel majątku. Jego zastępcą był Andreas Warnke z [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Z Nieżywięcia był też nauczyciel Johann Karau. W zarządzie zasiadali jeszcze Johann Fedtke i Albert Roß z Brzeźna. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23)
 
 Kasa nie przetrwała nawet półtora roku. 27 września 1904 roku członkowie postanowili ją rozwiązać. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z55PA35IGJUUZ4X6IA365V2EYHH7FUSF?issuepage=31) Dlaczego, ogłoszenie nie mówi.
 
-### Tysiąc podniebień
+### Wilhelm Müller z majątku
 
 3 lipca 1905 roku na majątku w Brzeźnie urodził się Wilhelm Müller, syn właściciela. Tu się wychował. Uczył się prawa i zdał pierwszy egzamin państwowy. W 1931 roku zaczął od nowa i poszedł na stomatologię. Do pracy doktorskiej posłużyły mu pomiary podniebień tysiąca pacjentów. Doktorem został 11 grudnia 1935 roku. [88](https://archive.org/details/IA40153712_0395/page/n24) Co robił później, nie wiemy.
-
-W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy. W maju 1903 roku właścicielem majątku w Brzeźnie był Julius Riewolt. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23) Albo majątek szybko zmieniał właścicieli, albo we wsi było ich kilka. W październiku 1914 roku jako właściciel ziemski z Brzeźna jest w spisie telefonów J. Woytalewicz. [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n190) Czy miał ten sam majątek, nie wiemy.
-
-Woytalewicz miał tu ziemię już wcześniej. We wrześniu 1910 roku ogłosił, że sprzedaje resztę swojego gospodarstwa: 103 morgi z sadem, za 56 000 marek. Dom polecał na mleczarnię, bo we wsi żadnej nie było. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HFYGA4RA7U6QPM5UL2P4YWU4LEH3GZX?issuepage=16) W listopadzie 1920 roku Johann Woytalewicz z Brzeźna, najpewniej ten sam, był w zarządzie rolniczej spółdzielni w Człuchowie. Razem kupowała ona towary i sprzedawała plony. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WP4WCODHQ4ICUIV65D7TTVWZMBKJEPGB?issuepage=31)
 
 ### Pęknięte koło
 
@@ -250,7 +248,13 @@ Podróżni musieli się w tym miejscu przesiadać. Następnego dnia od siódmej
 
 W 1905 roku 22 mieszkańców podało, że mówi po polsku. Pięć lat później było ich już 112 z 353, sami katolicy. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Skąd ta zmiana, spis nie wyjaśnia. Może przyjechali robotnicy, a może inaczej zadano pytanie.
 
-W maju 1910 roku berlińska gazeta wyliczała majątki, które przeszły z rąk niemieckich w polskie. Był wśród nich majątek Wielkego w Brzeźnie: 1070 mórg za 350 000 marek. Gazeta nazwała Brzeźno „całkiem niemiecką wsią”. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGQO5EJOJR7XQBBLUPUJWQZ4HPEN3BKY?issuepage=1) Kto go kupił, nie napisała.
+### Kto miał tu majątki
+
+W maju 1903 roku właścicielem majątku w Brzeźnie był Julius Riewolt. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23) W maju 1910 roku berlińska gazeta wyliczała majątki, które przeszły z rąk niemieckich w polskie. Był wśród nich majątek Wielkego w Brzeźnie: 1070 mórg za 350 000 marek. Gazeta nazwała Brzeźno „całkiem niemiecką wsią”. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGQO5EJOJR7XQBBLUPUJWQZ4HPEN3BKY?issuepage=1) Kto go kupił, nie napisała.
+
+W czerwcu 1911 roku majątek w Brzeźnie kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do rodziny Müllerów, nie wiemy. Albo majątek szybko zmieniał właścicieli, albo we wsi było ich kilka.
+
+Ziemię miał tu też Woytalewicz. We wrześniu 1910 roku ogłosił, że sprzedaje resztę swojego gospodarstwa: 103 morgi z sadem, za 56 000 marek. Dom polecał na mleczarnię, bo we wsi żadnej nie było. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HFYGA4RA7U6QPM5UL2P4YWU4LEH3GZX?issuepage=16) W październiku 1914 roku J. Woytalewicz jest w spisie telefonów jako właściciel ziemski z Brzeźna. [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n190) Który majątek miał, nie wiemy. W listopadzie 1920 roku Johann Woytalewicz, najpewniej ten sam, był w zarządzie rolniczej spółdzielni w Człuchowie. Razem kupowała ona towary i sprzedawała plony. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WP4WCODHQ4ICUIV65D7TTVWZMBKJEPGB?issuepage=31)
 
 ### Listy strat
 
@@ -264,6 +268,10 @@ Leo Struwe z 3. rezerwowego pułku piechoty był ranny na liście ze stycznia 1
 
 W środę 3 lutego 1915 roku, w czasie pierwszej wojny światowej, przy stacji stał pociąg. Wieczorem najechał na niego drugi. Zginęło siedmiu ludzi, trzynastu było rannych. Padło szesnaście koni. [53](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_032_168905) Pięć dni później przez Chojnice szedł ogromny pogrzeb zabitych żołnierzy. Mówili pastor i katolicki katecheta. [54](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_036_168910)
 
+### Krzyż Żelazny
+
+W czerwcu 1915 roku toruńska gazeta pisała o synu krawca Günthera z Brzeźna. Dostał Krzyż Żelazny i od razu stopień podporucznika. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_143_169025)
+
 ## 1918–1945 · Ostatnia stacja przed granicą
 
 ### Osiem kilometrów bez przystanku
@@ -276,13 +284,13 @@ W 1920 roku Chojnice znalazły się w Polsce, a Brzeźno zostało w Niemcze
 
 Mapa z 1935 roku. Granica biegnie wzdłuż prawej krawędzi, ze słupami od D.120 do D.131. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-### Po zebraniu
+### Zabójstwo po zebraniu
 
 W czerwcu 1925 roku szukał tu pracy czeladnik ślusarski, dopiero co wydalony z Polski. Znalazł ją u gospodarza na skraju Rychnów. W sobotę przyszedł do Brzeźna na zebranie związku dawnych żołnierzy i chciał się zapisać. Odmówiono mu. Około dziesiątej wieczorem ruszył do domu z dziewczyną. Szedł za nimi przebrany pomocnik z obory miejscowego majątku. Powalił ślusarza kijem. Rano znaleziono go w polu żyta. Umierał. Od wydalenia minęły trzy dni. Sprawca się przyznał, a gazeta podała, że powodem była zazdrość. [60](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71066043) Jak nazywał się zabity, nie podała.
 
 ### Szkoła zmienia wyznanie
 
-W 1887 roku szkoła była ewangelicka. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) W wykazie z listopada 1900 roku nadal jest ewangelicka. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwóch nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+W 1887 roku szkoła była ewangelicka, w listopadzie 1900 roku nadal. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwóch nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ### Sporna droga
 
@@ -296,7 +304,9 @@ Pierwsza gazeta napisała o „samowoli Polaków”. [110](https://www.deutsche
 
 W środę rano, 13 lutego 1929 roku, między [Wierzchowem](https://adamzorib.github.io/wierzchowo/) a Brzeźnem utknął pociąg osobowy. Zaspa miała 300 metrów długości, a pod śniegiem było około 20 centymetrów lodu. Lokomotywę trzeba było wyrąbać. Pociąg cofnięto do Wierzchowa. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6)
 
-W tym samym roku, w nocy z 2 na 3 grudnia, tym torem przejechał pociąg specjalny. Wiózł z Ejtkun do obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/) 401 Niemców z Rosji. Wśród nich było 157 dzieci. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1)
+### Pociąg z uchodźcami
+
+W nocy z 2 na 3 grudnia 1929 roku przez Brzeźno przejechał pociąg specjalny. Wiózł z Ejtkun do obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/) 401 Niemców z Rosji. Wśród nich było 157 dzieci. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1)
 
 ### Wiadomości z granicy
 
@@ -322,7 +332,15 @@ Sąsiednie Rychnowy Armia Czerwona zajęła 26 lutego 1945 roku. [76](https://a
 
 ### Trzydzieści siedem rodzin
 
-We wrześniu 1947 roku mieszkały tu 34 rodziny polskie i trzy ukraińskie. [66](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Kilka tygodni wcześniej ogłoszono urzędowo nazwę Brzeźno. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) W 1952 roku chłopi założyli spółdzielnię produkcyjną, czyli wspólne gospodarstwo. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66997) W 1954 roku wieś znalazła się w jednej gromadzie, czyli małej gminie, z Rychnowami i Nieżywięciem. [104](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W 1970 roku rolnicy prosili, żeby znów otworzyć punkt skupu mleka. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70602) W grudniu 1982 roku działacz spółdzielni mleczarskiej opowiadał gazecie, że w Brzeźnie „stale były kłótnie przy skupie mleka”. Mówił, że jeden z członków rady spółdzielni zaprowadził spokój. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
+We wrześniu 1947 roku mieszkały tu 34 rodziny polskie i trzy ukraińskie. [66](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Kilka tygodni wcześniej ogłoszono urzędowo nazwę Brzeźno. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090) W 1952 roku chłopi założyli spółdzielnię produkcyjną, czyli wspólne gospodarstwo. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66997) W 1954 roku wieś znalazła się w jednej gromadzie, czyli małej gminie, z Rychnowami i Nieżywięciem. [104](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
+### Dom z 1800 roku
+
+W rejestrze zabytków gminy jest jedna chata. To dom z Brzeźna, spod numeru 16, z 1800 roku. Wpisano go 20 grudnia 1965 roku. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Czy jeszcze stoi, wykaz nie mówi.
+
+### Skup mleka
+
+W 1970 roku rolnicy prosili, żeby znów otworzyć punkt skupu mleka. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70602) W grudniu 1982 roku działacz spółdzielni mleczarskiej opowiadał gazecie, że w Brzeźnie „stale były kłótnie przy skupie mleka”. Mówił, że jeden z członków rady spółdzielni zaprowadził spokój. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
 
 ### Kościół po 166 latach
 
@@ -354,7 +372,7 @@ Na zdjęciach z listopada 2026 roku widać między drzewami nagrobek Berthy G�
 
 Było w Brzeźnie miejsce, które przypominało zaniedbaną łąkę. Dookoła rosły lipy. Wzięło się za nie pięć młodych małżeństw. Napisali projekt i wysłali go do fundacji. Wniosków było ponad czterysta, a pieniądze dostało około dwudziestu. Brzeźno było piąte. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584)
 
-Na początku listopada 2008 roku gazeta opisała otwarcie. Był już ogrodzony plac z wiatą i ogródkiem zabaw, a na otwarciu symboliczny szampan. Nazwano go Lipowym placem. Grupa planowała jeszcze boisko do koszykówki i siatkówki. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) Ile to kosztowało i kto dołożył pieniądze, mówi następny rozdział.
+Na początku listopada 2008 roku gazeta opisała otwarcie. Był już ogrodzony plac z wiatą i ogródkiem zabaw, a na otwarciu symboliczny szampan. Nazwano go Lipowym placem. Grupa planowała jeszcze boisko do koszykówki i siatkówki. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) Na wiatę za świetlicą grupa zdobyła około dziesięciu tysięcy złotych. Całość kosztowała ponad dwadzieścia tysięcy. Resztę zebrano na „Dniu ziemniaka” i od sponsorów. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
 
 ### Jeden pas asfaltu
 
@@ -362,15 +380,13 @@ Wiosną 2010 roku droga z dawnej berlinki do Brzeźna miała jeden pas asfaltu
 
 W sołectwie, czyli we wsi i na osiedlu po dawnym PGR, było zameldowanych 258 osób. Rolników można było „policzyć na palcach jednej ręki”. Na zakupy i do lekarza jeździło się do Chojnic, bo są bliżej. Do Człuchowa tylko po sprawy urzędowe. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
 
-Grupa młodych z Brzeźna zdobyła około dziesięciu tysięcy złotych na wiatę za świetlicą. Całość kosztowała ponad dwadzieścia tysięcy. Resztę zebrano na „Dniu ziemniaka” i od sponsorów. Obok powstał plac zabaw. O pieniądze na oczyszczenie stawu proszono trzeci rok, na razie bez skutku. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
+O pieniądze na oczyszczenie stawu proszono trzeci rok, na razie bez skutku. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82626)
 
 We wrześniu 2010 roku gotowa była inna droga, z Brzeźna do tego osiedla. Dostała ponad kilometr nowego asfaltu i była „gładka jak dywan”. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643)
 
 ### Prosto do Chojnic
 
-Pociągi znów jeżdżą prosto do Chojnic. Przystanek nazywa się teraz Brzeźno Człuchowskie. W 2022 roku wsiadało tu i wysiadało najwyżej dziewięć osób dziennie. [74](https://pl.wikipedia.org/wiki/Brze%C5%BAno_Cz%C5%82uchowskie) Na zdjęciu z marca 2026 roku peron jest pusty. [75](https://commons.wikimedia.org/wiki/File:BrzeznoCzluchowskieTrainStop.jpg) We wsi mieszkają 283 osoby. [73](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim))
-
-W rejestrze zabytków gminy jest jedna chata. To dom z Brzeźna, spod numeru 16, z 1800 roku. Wpisano go 20 grudnia 1965 roku. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Czy jeszcze stoi, wykaz nie mówi.
+Pociągi znów jeżdżą prosto do Chojnic. Przystanek nazywa się teraz Brzeźno Człuchowskie. W 2022 roku wsiadało tu i wysiadało najwyżej dziewięć osób dziennie. [74](https://pl.wikipedia.org/wiki/Brze%C5%BAno_Cz%C5%82uchowskie) Na zdjęciu z marca 2026 roku peron jest pusty. [75](https://commons.wikimedia.org/wiki/File:BrzeznoCzluchowskieTrainStop.jpg) Na koniec 2025 roku były tu zameldowane 283 osoby. [80](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf)
 
 ## Kalendarium
 
@@ -380,7 +396,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 IV 1352** — Wieś dostaje pole za brakujące trzy i pół łanu. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1570** — Spis: 51 łanów, karczma, kościół. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up)
+**1570** — Kościół dostaje luterański kaznodzieja z Człuchowa. Spis liczy 51 łanów. [5](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up)
 
 **20 V 1609** — Zboże wolno mleć tylko w młynie Mankowo albo w Wierzchowie. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -418,17 +434,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 VIII 1889** — Gazeta urzędowa: katolicy przechodzą z Debrzna do Chojnic. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339)
 
-**V 1891** — Biederstedt jest ławnikiem w sądzie do spraw rent. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
-
 **1 X 1895** — Pierwszy pociąg staje na przystanku „Niesewanz”. [37](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649)
 
 **1 V 1896** — Przystanek nazywa się „Dt. Briesen”. [39](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=162)
 
 **II 1897** — Strzał przy bramie. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_040_264015)
-
-**IV 1897** — Gazeta wymienia wpłatę z Brzeźna: 1,75 marki dla chorego Rudolfa Falba. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_090_264451/page/n2)
-
-**I 1899** — Ottoshof na sprzedaż. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750/page/n4)
 
 **7 VIII 1899** — Kobieta i dzbanek pod pociągiem. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296165/page/n1/mode/1up)
 
@@ -441,8 +451,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **19 X 1901** — Termin licytacji majątku. [101](https://www.digitale-sammlungen.de/de/view/bsb12059163?page=10)
 
 **18 V 1903** — Statut kasy oszczędności i pożyczek. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23)
-
-**27 IX 1904** — Członkowie rozwiązują kasę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z55PA35IGJUUZ4X6IA365V2EYHH7FUSF?issuepage=31)
 
 **3 VII 1905** — Na majątku rodzi się Wilhelm Müller, późniejszy doktor stomatologii. [88](https://archive.org/details/IA40153712_0395/page/n24)
 
@@ -470,11 +478,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 II 1929** — Pociąg z Wierzchowa staje w zaspie. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6)
 
+**2/3 XII 1929** — Przez Brzeźno jedzie pociąg z 401 Niemcami z Rosji do obozu w Czarnem. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1)
+
 **VIII 1932** — Wyrok na robotnika Schirka. [62](https://www.digitale-sammlungen.de/de/view/bsb00011779?page=796)
 
 **IX 1936** — Strażacy pomagają po polskiej stronie. [63](https://polona.pl/preview/3aa8460c-9383-4125-b866-b6d4f2bf2990)
-
-**1942** — Centrala w Brzeźnie ma w książce czternaście wpisów. [103](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310)
 
 **31 VII 1947** — Urzędowa nazwa Brzeźno. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090)
 
@@ -484,19 +492,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Brzeźno w gromadzie Rychnowy. [104](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
-**XII 1982** — Gazeta o dawnych kłótniach przy skupie mleka. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
+**20 XII 1965** — Dom z 1800 roku trafia do rejestru zabytków. [79](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 **20 V 1984** — Poświęcenie nowego kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
 
 **V 2004** — Saperzy zabierają bombę z drogi. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
-**VII 2004** — Zapowiedź likwidacji linii kolejowej. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78242)
-
 **IX 2006** — Krzyż na dawnym cmentarzu. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
 
 **XI 2008** — Gazeta opisuje otwarcie Lipowego placu. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584)
-
-**IX 2010** — Gazeta pisze o nowym asfalcie z Brzeźna do osiedla. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643)
 
 ## Liczby, nazwy, osoby
 
@@ -554,6 +558,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Erich Bennewitz** — uczeń, świadek w procesie w 1901 roku
 
 **August Kath** — gospodarz, sądzony po zamieszkach w Chojnicach w 1900 roku
+
+**Julius Riewolt** — właściciel majątku, prowadził kasę w 1903 roku
 
 **Wilhelm Müller** — doktor stomatologii, urodzony w 1905 roku na majątku
 
