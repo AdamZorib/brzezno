@@ -88,7 +88,7 @@ W 1818 roku na rozkaz władz rozebrano kościół świętego Wawrzyńca. [8](h
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Briesen”, najpewniej szkoła wiejska w Brzeźnie. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Wiersz niżej stoi drugie „Briesen”, z dopiskiem „Brzeznow”. To najpewniej [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/). Dopisek dodano pewnie po to, żeby nie pomylić obu wsi.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Briesen”, najpewniej szkoła wiejska w Brzeźnie. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Wiersz niżej stoi drugie „Briesen”, z dopiskiem „Brzeznow”. To najpewniej Brzeźno Szlacheckie. Dopisek dodano pewnie po to, żeby nie pomylić obu wsi.
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
@@ -154,7 +154,7 @@ U góry gazeta o prośbie wsi, u dołu urzędowa zmiana nazwy przystanku. [38
 
 Z Brzeźna mogła ruszać jeszcze jedna kolej. W marcu 1896 roku komisja chciała, żeby zaczynała się tu nowa linia przez północno-wschodnią część powiatu. [Człuchów](https://adamzorib.github.io/czluchow/) zaprotestował i tor poprowadzono z miasta. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
-Kolej przydawała się od razu. W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do załadunku. [44](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) Wdowa Auguste Gast sprzedawała 113 hektarów i w ogłoszeniu podkreśliła, że przystanek jest tuż przy wsi. Chciała 78 000 marek, dostała 70 200. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497)
+Kolej przydawała się od razu. W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do załadunku. [44](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) Wdowa Auguste Gast sprzedawała 113 hektarów i w ogłoszeniu podkreśliła, że przystanek jest tuż przy wsi. Chciała 78 000 marek, dostała 70 200. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497)
 
 ### Wapno na groch
 
@@ -204,11 +204,19 @@ Na jego korzyść zeznawali ludzie z okolicy. Gospodarz Behnke z Brzeźna, kt�
 
 3 lipca 1905 roku na majątku w Brzeźnie urodził się Wilhelm Müller, syn właściciela. Tu się wychował. Uczył się prawa i zdał pierwszy egzamin państwowy. W 1931 roku zaczął od nowa i poszedł na stomatologię. Do pracy doktorskiej posłużyły mu pomiary podniebień tysiąca pacjentów. Doktorem został 11 grudnia 1935 roku. [88](https://archive.org/details/IA40153712_0395/page/n24) Co robił później, nie wiemy.
 
-W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy.
+W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy.
 
 ### Język polski
 
 W 1905 roku 22 mieszkańców podało, że mówi po polsku. Pięć lat później było ich już 112 z 353, sami katolicy. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Skąd ta zmiana, spis nie wyjaśnia. Może przyjechali robotnicy, a może inaczej zadano pytanie.
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 41 wpisów z miejscem Deutsch Briesen albo Königlich Briesen w powiecie człuchowskim. To dwie nazwy tej samej wsi. Wpisy dotyczą 31 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 5 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1916 roku: Ernst Sackczewski, Leo Stuwe. Z 1918 roku: Richard Maßloch. Z 1919 roku: Wilhelm Roggenbuck, Franz Kupszyk. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Leo Struwe z 3. rezerwowego pułku piechoty był ranny na liście ze stycznia 1915 roku. W sierpniu 1916 roku stoi, że nie żyje Leo Stuwe z tego samego pułku. [93](https://doi.org/10.5281/zenodo.18330751) To najpewniej jeden człowiek. Dziewiętnaście wpisów ma samo „Briesen”. Mogło chodzić o tę wieś albo o [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/), więc ich nie liczono. [93](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ### Zderzenie
 
@@ -343,6 +351,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1910** — Spis: 112 z 353 mieszkańców mówi po polsku. [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 **VI 1911** — Majątek kupuje rolnik Schulz z Nakła. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 5 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
 **3 II 1915** — Zderzenie pociągów, siedmiu zabitych. [53](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_032_168905)
 
@@ -665,10 +675,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Petycja o miejsce załadunku towarów przy przystanku. — Tekst rozpoznany maszynowo · XII 2026
 
 46. [Der Gesellige (Grudziądz), 27 X 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497) · DE  
-   Wdowa Auguste Gast sprzedaje 113 ha za 70 200 marek. — Tekst rozpoznany maszynowo · XII 2026
+   Wdowa Auguste Gast sprzedaje 113 ha za 70 200 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 47. [Der Gesellige (Grudziądz), 28 XII 1898, ogłoszenie](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) · DE  
-   Ta sama wdowa żądała 78 000 marek; „tuż przy wsi przystanek kolejowy”. — Tekst rozpoznany maszynowo · XII 2026
+   Ta sama wdowa żądała 78 000 marek; „tuż przy wsi przystanek kolejowy”. — Tekst rozpoznany maszynowo · XII 2026
 
 48. [Thorner Presse, I 1899](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_020_160750) · DE  
    Ottoshof ma wyjść z gminy, żeby kupił go fiskus leśny. — Tekst rozpoznany maszynowo · XII 2026
@@ -800,10 +810,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z powiatu człuchowskiego z 20 stycznia: majątek Ottoshof zaproponowano na sprzedaż lasom państwowym. — Odczyt ze skanu · XII 2026
 
 91. [Die Presse nr 146, VI 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) · DE  
-   Wiadomość z Chojnic z 22 czerwca: majątek Dt. Briesen sprzedany za 215 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+   Wiadomość z Chojnic z 22 czerwca: majątek Dt. Briesen sprzedany za 215 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 92. [„Der Gesellige”, Grudziądz, nr 75, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) · DE  
    Wiadomość z Człuchowa z 26 marca: nowa kolej ma wyjść z Brzeźna — Odczyt ze skanu · XII 2026
+
+93. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 41 wpisów z miejscem Deutsch Briesen albo Königlich Briesen, Kreis Schlochau, 31 różnych nazwisk z imieniem, 5 ze słowem „tot”. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
