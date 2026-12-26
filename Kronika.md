@@ -160,7 +160,7 @@ U góry gazeta o prośbie wsi, u dołu urzędowa zmiana nazwy przystanku. [38
 
 Z Brzeźna mogła ruszać jeszcze jedna kolej. W marcu 1896 roku komisja chciała, żeby zaczynała się tu nowa linia przez północno-wschodnią część powiatu. [Człuchów](https://adamzorib.github.io/czluchow/) zaprotestował i tor poprowadzono z miasta. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
-Kolej przydawała się od razu. W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do załadunku. [44](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) Wdowa Auguste Gast sprzedawała 113 hektarów i w ogłoszeniu podkreśliła, że przystanek jest tuż przy wsi. Chciała 78 000 marek, dostała 70 200. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497)
+Kolej przydawała się od razu. W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do załadunku. [44](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr145) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_296_264837) Wdowa Auguste Gast sprzedawała 113 hektarów i w ogłoszeniu podkreśliła, że przystanek jest tuż przy wsi. Chciała 78 000 marek, dostała 70 200. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_303_259368) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_253_259497) Na miejsce do załadunku wieś czekała do 1912 roku. Od 1 października przystanek miał być stacją czwartej klasy. Można było odtąd wysyłać całe wagony, także ze zwierzętami. Nie przyjmowano tylko materiałów wybuchowych i rzeczy, do których potrzebna była rampa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FGIJBDL7UDLR4VSGUZZV3VK7B4UG7ZRF?issuepage=24)
 
 ### Wapno na groch
 
@@ -226,15 +226,31 @@ Na 19 października 1901 roku sąd w Człuchowie wyznaczył licytację majątk
 
 Podobne ogłoszenie było już wcześniej. Na 7 stycznia 1858 roku ten sam sąd zapowiedział przymusową sprzedaż ziemi Triesta. Zapisano go jako właściciela majątku. Wyceniono ją na 8855 talarów. [97](https://www.digitale-sammlungen.de/de/view/bsb10486472?page=1298) Czy to była ta sama ziemia, nie wiemy.
 
+### Kasa na szesnaście miesięcy
+
+18 maja 1903 roku spisano statut kasy oszczędności i pożyczek w Brzeźnie. Miała też tanio kupować to, co potrzebne w gospodarstwach, i dobrze sprzedawać plony. Kierował nią Julius Riewolt, właściciel majątku. Jego zastępcą był Andreas Warnke z [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Z Nieżywięcia był też nauczyciel Johann Karau. W zarządzie zasiadali jeszcze Johann Fedtke i Albert Roß z Brzeźna. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23)
+
+Kasa nie przetrwała nawet półtora roku. 27 września 1904 roku członkowie postanowili ją rozwiązać. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z55PA35IGJUUZ4X6IA365V2EYHH7FUSF?issuepage=31) Dlaczego, ogłoszenie nie mówi.
+
 ### Tysiąc podniebień
 
 3 lipca 1905 roku na majątku w Brzeźnie urodził się Wilhelm Müller, syn właściciela. Tu się wychował. Uczył się prawa i zdał pierwszy egzamin państwowy. W 1931 roku zaczął od nowa i poszedł na stomatologię. Do pracy doktorskiej posłużyły mu pomiary podniebień tysiąca pacjentów. Doktorem został 11 grudnia 1935 roku. [88](https://archive.org/details/IA40153712_0395/page/n24) Co robił później, nie wiemy.
 
 W czerwcu 1911 roku majątek kupił rolnik Schulz z Nakła. Zapłacił 215 000 marek. Sprzedawała bydgoska firma, która handlowała majątkami. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) Czy wcześniej należał do Müllerów, nie wiemy. W październiku 1914 roku jako właściciel ziemski z Brzeźna jest w spisie telefonów J. Woytalewicz. [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n190) Czy miał ten sam majątek, nie wiemy.
 
+Woytalewicz miał tu ziemię już wcześniej. We wrześniu 1910 roku ogłosił, że sprzedaje resztę swojego gospodarstwa: 103 morgi z sadem, za 56 000 marek. Dom polecał na mleczarnię, bo we wsi żadnej nie było. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HFYGA4RA7U6QPM5UL2P4YWU4LEH3GZX?issuepage=16) W listopadzie 1920 roku Johann Woytalewicz z Brzeźna, najpewniej ten sam, był w zarządzie rolniczej spółdzielni w Człuchowie. Razem kupowała ona towary i sprzedawała plony. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WP4WCODHQ4ICUIV65D7TTVWZMBKJEPGB?issuepage=31)
+
+### Pęknięte koło
+
+24 września 1908 roku około wpół do czwartej po południu pociąg jadący do Szczecinka wypadł z szyn. Stało się to między Chojnicami a Brzeźnem. Pękła obręcz koła. Pociąg wiózł ludzi i towary: miał cztery wagony osobowe, trzy towarowe i jeden bagażowy. Lekko ranna została jedna kobieta. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAKX3F6XT3NY5YJLTBUODG7SJYGEXZAS?issuepage=5)
+
+Podróżni musieli się w tym miejscu przesiadać. Następnego dnia od siódmej rano tor był znowu wolny. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAKX3F6XT3NY5YJLTBUODG7SJYGEXZAS?issuepage=5)
+
 ### Język polski
 
 W 1905 roku 22 mieszkańców podało, że mówi po polsku. Pięć lat później było ich już 112 z 353, sami katolicy. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Skąd ta zmiana, spis nie wyjaśnia. Może przyjechali robotnicy, a może inaczej zadano pytanie.
+
+W maju 1910 roku berlińska gazeta wyliczała majątki, które przeszły z rąk niemieckich w polskie. Był wśród nich majątek Wielkego w Brzeźnie: 1070 mórg za 350 000 marek. Gazeta nazwała Brzeźno „całkiem niemiecką wsią”. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGQO5EJOJR7XQBBLUPUJWQZ4HPEN3BKY?issuepage=1) Kto go kupił, nie napisała.
 
 ### Listy strat
 
@@ -414,11 +430,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 X 1901** — Termin licytacji majątku. [101](https://www.digitale-sammlungen.de/de/view/bsb12059163?page=10)
 
+**18 V 1903** — Statut kasy oszczędności i pożyczek. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23)
+
+**27 IX 1904** — Członkowie rozwiązują kasę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z55PA35IGJUUZ4X6IA365V2EYHH7FUSF?issuepage=31)
+
 **3 VII 1905** — Na majątku rodzi się Wilhelm Müller, późniejszy doktor stomatologii. [88](https://archive.org/details/IA40153712_0395/page/n24)
+
+**24 IX 1908** — Pociąg do Szczecinka wypada z szyn, jedna osoba lekko ranna. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAKX3F6XT3NY5YJLTBUODG7SJYGEXZAS?issuepage=5)
+
+**V 1910** — Gazeta podaje, że majątek Wielkego przeszedł w polskie ręce. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGQO5EJOJR7XQBBLUPUJWQZ4HPEN3BKY?issuepage=1)
 
 **1 XII 1910** — Spis: 112 z 353 mieszkańców mówi po polsku. [26](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 **VI 1911** — Majątek kupuje rolnik Schulz z Nakła. [91](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1)
+
+**1 X 1912** — Przystanek ma zostać stacją, na której ładuje się całe wagony. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FGIJBDL7UDLR4VSGUZZV3VK7B4UG7ZRF?issuepage=24)
 
 **1914–1919** — Listy strat z wojny. Przy 5 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
 
@@ -946,7 +972,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: nowy asfalt z Brzeźna do osiedla, 278 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
 
 109. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
-   s. 1: list z powiatu człuchowskiego o okręgach wyborczych — Tekst rozpoznany maszynowo · XII 2026
+   s. 1: list z powiatu człuchowskiego o okręgach wyborczych — Odczyt ze skanu · XII 2026
 
 110. [Hallesche Zeitung, 23 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MUTXEGC26UTHIXD3GIEX7BCXZNMIVEY?issuepage=1) · DE  
    s. 1: pierwsza wiadomość o zatrzymaniu, „Ein neuer Willkürakt der Polen” — Tekst rozpoznany maszynowo · XII 2026
@@ -964,10 +990,31 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 6: pociąg w zaspie między Firchau a Deutsch-Briesen. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 115. [Haaner Zeitung, 4 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1) · DE  
-   s. 1: pociąg z Niemcami z Rosji jedzie przez Brzeźno — Tekst rozpoznany maszynowo · XII 2026
+   s. 1: pociąg z Niemcami z Rosji jedzie przez Brzeźno — Odczyt ze skanu · XII 2026
 
 116. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
    S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich Biederstedt z Brzeźna. — Odczyt ze skanu · XII 2026
+
+117. [Deutscher Reichsanzeiger, 18 VI 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XVHAV6WNQSWPGQILRRTPB5B456STWPV?issuepage=23) · DE  
+   S. 23: sąd w Człuchowie wpisuje kasę z Dt. Briesen. — Odczyt ze skanu · XII 2026
+
+118. [Deutscher Reichsanzeiger, 8 XI 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z55PA35IGJUUZ4X6IA365V2EYHH7FUSF?issuepage=31) · DE  
+   S. 31: kasa rozwiązana uchwałą z 27 września. — Odczyt ze skanu · XII 2026
+
+119. [Tägliche Rundschau, 25 IX 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAKX3F6XT3NY5YJLTBUODG7SJYGEXZAS?issuepage=5) · DE  
+   S. 5: pociąg wypadł z szyn między Chojnicami a Dt. Briesen. — Odczyt ze skanu · XII 2026
+
+120. [Tägliche Rundschau, 19 V 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGQO5EJOJR7XQBBLUPUJWQZ4HPEN3BKY?issuepage=1) · DE  
+   S. 1: majątki, które przeszły z rąk niemieckich w polskie. — Odczyt ze skanu · XII 2026
+
+121. [Deutsche Tageszeitung, 7 IX 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7HFYGA4RA7U6QPM5UL2P4YWU4LEH3GZX?issuepage=16) · DE  
+   S. 16: Woytalewicz sprzedaje 103 morgi. — Odczyt ze skanu · XII 2026
+
+122. [Deutscher Reichsanzeiger, 20 IX 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FGIJBDL7UDLR4VSGUZZV3VK7B4UG7ZRF?issuepage=24) · DE  
+   S. 24: od 1 października Dt. Briesen jest stacją czwartej klasy. — Odczyt ze skanu · XII 2026
+
+123. [Deutscher Reichsanzeiger, 27 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WP4WCODHQ4ICUIV65D7TTVWZMBKJEPGB?issuepage=31) · DE  
+   S. 31: rolnicza spółdzielnia zakupu i sprzedaży w Człuchowie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
