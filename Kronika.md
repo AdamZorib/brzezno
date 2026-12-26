@@ -240,7 +240,7 @@ W czerwcu 1925 roku szukał tu pracy czeladnik ślusarski, dopiero co wydalony
 
 ### Szkoła zmienia wyznanie
 
-W 1887 roku szkoła była ewangelicka. W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwóch nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+W 1887 roku szkoła była ewangelicka. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) W wykazie z listopada 1900 roku nadal jest ewangelicka. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwóch nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ### Wiadomości z granicy
 
@@ -820,6 +820,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) · DE  
    Obraz 900: okręg wyborczy nr 65, Briesen i Niesewanz. Podpis: „Welnitz, Pfarrer, und Genossen”. Obrazy 898–899: ocena i wniosek komisji z 6 V 1891, z nazwą „Deutsch-Briesen”. Obrazy 85–86: kandydaci i głosy. — Odczyt ze skanu · XII 2026
+
+95. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 13: Kgl. Briesen, wyznanie ewangelickie, jedna posada nauczyciela. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
