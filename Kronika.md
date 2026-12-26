@@ -176,7 +176,7 @@ Koniec jednej szpalty i początek następnej. [49](https://archive.org/details/
 
 ### Większa wieś chodzi do mniejszej
 
-W 1890 roku głosowało się w Brzeźnie, które miało 302 mieszkańców. Musieli tu przychodzić ludzie z dwa razy większego Nieżywięcia. W proteście wyborczym zapytano, dlaczego nie odwrotnie. [50](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) Po wyborach z jesieni 1898 roku skargę powtórzono. Do Brzeźna przydzielono wtedy też Rychnowy, jeszcze większe. Skarżący twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [51](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+W 1890 roku głosowało się w Brzeźnie, które miało 302 mieszkańców. Musieli tu przychodzić ludzie z dwa razy większego Nieżywięcia. W proteście wyborczym zapytano, dlaczego nie odwrotnie. [50](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) Skarżyli się zwolennicy liberała, który przegrał. Komisja parlamentu zaproponowała jednak uznać wybór za ważny. [94](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Po wyborach z jesieni 1898 roku skargę powtórzono. Do Brzeźna przydzielono wtedy też Rychnowy, jeszcze większe. Skarżący twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [51](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
 ### Świadek ma piętnaście lat
 
@@ -817,6 +817,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 41 wpisów z miejscem Deutsch Briesen albo Königlich Briesen, Kreis Schlochau, 31 różnych nazwisk z imieniem, 5 ze słowem „tot”. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+94. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) · DE  
+   Obraz 900: okręg wyborczy nr 65, Briesen i Niesewanz. Podpis: „Welnitz, Pfarrer, und Genossen”. Obrazy 898–899: ocena i wniosek komisji z 6 V 1891, z nazwą „Deutsch-Briesen”. Obrazy 85–86: kandydaci i głosy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
