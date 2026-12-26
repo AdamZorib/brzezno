@@ -340,6 +340,8 @@ W lipcu 2004 roku gazeta ostrzegała, że w grudniu może zniknąć linia Cho
 
 W kwietniu 2005 roku wieś miała dwa zmartwienia. Pierwsze to rachunki za ścieki, ponad dziesięć złotych za metr sześcienny. Drugie to samochód z Chojnic, z którego chleb był o kilkadziesiąt groszy tańszy niż w sklepie. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
 
+„Dlaczego starsi ludzie mają chodzić do wsi, skoro chleb przywożony jest bezpośrednio do nas”, pytała mieszkanka osiedla. Sołtys poskarżył się w gminie i w sanepidzie. Sekretarz gminy wyjaśnił, że samochód stawał przy drodze, a tego nie było wolno. Zajęła się nim też straż gminna. Potem zatrzymywał się już na prywatnym podwórku i według gminy wszystko było zgodne z prawem. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81778)
+
 ### Krzyż
 
 Na południowym skraju wsi, wśród pól, jest dawny niemiecki cmentarz. W 1992 roku naliczono tam 98 mogił, czternaście lip i dwanaście kasztanowców. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
@@ -347,6 +349,12 @@ Na południowym skraju wsi, wśród pól, jest dawny niemiecki cmentarz. W 1992
 We wrześniu 2006 roku stanął na nim krzyż. Zapłacili za niego mieszkańcy. Proboszcz Franciszek Sowiźrał przypomniał, że odprawił tu nabożeństwo już w 1985 roku. Wytykano mu wtedy, że modli się za tych, którzy mordowali Polaków. „Może ci, którzy są tu pochowani, nie patrzyli źle na polskość tej ziemi?”, odpowiadał. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) „A teraz wszystko się odwróciło”, powiedział. Ci, którzy wtedy nie chcieli pojednania, „pierwsi spojrzeli na Zachód”. Dodał, że modlitwa za zmarłych nie oznacza poparcia dla zła. Parafia nie chciała jednak przejąć cmentarza. Nie miała na to pieniędzy. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
 
 Na zdjęciach z listopada 2026 roku widać między drzewami nagrobek Berthy Günther z domu Sieratzki, urodzonej w 1868 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/brzezno-cmentarz.html)
+
+### Lipowy plac
+
+Było w Brzeźnie miejsce, które przypominało zaniedbaną łąkę. Dookoła rosły lipy. Wzięło się za nie pięć młodych małżeństw. Napisali projekt i wysłali go do fundacji. Wniosków było ponad czterysta, a pieniądze dostało około dwudziestu. Brzeźno było piąte. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584)
+
+Na początku listopada 2008 roku gazeta opisała otwarcie. Był już ogrodzony plac z wiatą i ogródkiem zabaw, a na otwarciu symboliczny szampan. Nazwano go Lipowym placem. Grupa planowała jeszcze boisko do koszykówki i siatkówki. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) Ile to kosztowało i kto dołożył pieniądze, mówi następny rozdział.
 
 ### Jeden pas asfaltu
 
@@ -485,6 +493,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2004** — Zapowiedź likwidacji linii kolejowej. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78242)
 
 **IX 2006** — Krzyż na dawnym cmentarzu. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+**XI 2008** — Gazeta opisuje otwarcie Lipowego placu. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584)
 
 **IX 2010** — Gazeta pisze o nowym asfalcie z Brzeźna do osiedla. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643)
 
@@ -1020,6 +1030,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku. 26 lutego: Kiełpin. 27 lutego: Człuchów. Brzeźna nie ma. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) · PL  
+   S. 10: „Lipowy plac” w Brzeźnie, rozmowa z radną gminy Człuchów. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
