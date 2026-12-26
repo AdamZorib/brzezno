@@ -194,6 +194,8 @@ Koniec jednej szpalty i początek następnej. [49](https://archive.org/details/
 
 W 1890 roku głosowało się w Brzeźnie, które miało 302 mieszkańców. Musieli tu przychodzić ludzie z dwa razy większego Nieżywięcia. W proteście wyborczym zapytano, dlaczego nie odwrotnie. [50](https://www.digitale-sammlungen.de/de/view/bsb11502743?page=345) Skarżyli się zwolennicy liberała, który przegrał. Komisja parlamentu zaproponowała jednak uznać wybór za ważny. [94](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Po wyborach z jesieni 1898 roku skargę powtórzono. Do Brzeźna przydzielono wtedy też Rychnowy, jeszcze większe. Skarżący twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [51](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
+Skargi były już wcześniej. Jesienią 1876 roku, przed wyborami do sejmu pruskiego, ktoś z powiatu napisał do gazety, że Brzeźno i Nieżywięć leżą blisko siebie i razem byłyby dobrym okręgiem. Tymczasem 268 mieszkańców Brzeźna przydzielono do [Kołdowa](https://adamzorib.github.io/koldowo/). Żeby zagłosować, trzeba było przejść przez obcy okręg i całe miasto Człuchów. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
+
 ### Świadek ma piętnaście lat
 
 W marcu 1900 roku zamordowano w Chojnicach gimnazjalistę Ernsta Wintera, syna budowniczego z [Przechlewa](https://adamzorib.github.io/przechlewo/#szyby). Antysemici rozpuścili kłamstwo, że zabili go Żydzi. Doszło do zamieszek. [77](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) W lutym 1901 roku sądzono Moritza Lewy’ego. Nie o morderstwo, lecz o to, że pod przysięgą powiedział, że Wintera nie znał. [52](https://www.digitale-sammlungen.de/de/view/bsb12070605?page=248)
@@ -263,6 +265,20 @@ W czerwcu 1925 roku szukał tu pracy czeladnik ślusarski, dopiero co wydalony
 ### Szkoła zmienia wyznanie
 
 W 1887 roku szkoła była ewangelicka. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) W wykazie z listopada 1900 roku nadal jest ewangelicka. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku była już katolicka. Z 52 dzieci 35 było katolikami, uczyło dwóch nauczycieli. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+### Sporna droga
+
+W środę wieczorem, 20 lipca 1927 roku, robotnik kolejowy z Brzeźna wracał do domu z wozem trawy. Zawracał i wjechał na drogę przy samej granicy. Polscy strażnicy go zatrzymali i zabrali razem z zaprzęgiem. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MUTXEGC26UTHIXD3GIEX7BCXZNMIVEY?issuepage=1) [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WADRPGLHJSTWY7SWNHPD74J7LNYMKMIC?issuepage=2)
+
+Pierwsza gazeta napisała o „samowoli Polaków”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MUTXEGC26UTHIXD3GIEX7BCXZNMIVEY?issuepage=1) Kilka dni później niemiecki urząd graniczny w [Nieżywięciu](https://adamzorib.github.io/niezywiec/) wyjaśnił, że droga biegnie kilka metrów za kamieniem granicznym, już po polskiej stronie. Umówiono się, że wolno nią chodzić tylko niemieckim strażnikom. Robotnika zatrzymano za przekroczenie granicy, więc urzędy na razie nic nie robiły. Dawniej była to zwykła droga na pola Brzeźna. Do kogo ma należeć, oba państwa jeszcze nie ustaliły. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WADRPGLHJSTWY7SWNHPD74J7LNYMKMIC?issuepage=2)
+
+7 maja 1928 roku robotnik z majątku miał orać pole ziemniaków przy samej granicy. Na chwilę wszedł do lasu obok. Polski strażnik go zatrzymał i zabrano go do Chojnic. Konie z pługiem stały same, aż znaleźli je inni robotnicy. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UAC5TV2EHCQNC343ILJ7CP2AQPXSZ77?issuepage=1) [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55PBA4LSBQYNYE4S644NO4LULUPLQWMK?issuepage=5) Kiedy obu wypuszczono, nie wiemy. Znamy tylko niemieckie wiadomości, a te gazety pisały o Polsce wrogo.
+
+### Lokomotywa w lodzie
+
+W środę rano, 13 lutego 1929 roku, między [Wierzchowem](https://adamzorib.github.io/wierzchowo/) a Brzeźnem utknął pociąg osobowy. Zaspa miała 300 metrów długości, a pod śniegiem było około 20 centymetrów lodu. Lokomotywę trzeba było wyrąbać. Pociąg cofnięto do Wierzchowa. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6)
+
+W tym samym roku, w nocy z 2 na 3 grudnia, tym torem przejechał pociąg specjalny. Wiózł z Ejtkun do obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/) 401 Niemców z Rosji. Wśród nich było 157 dzieci. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1)
 
 ### Wiadomości z granicy
 
@@ -409,6 +425,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1925** — Zabójstwo po zebraniu. [60](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71066043)
 
 **1 V 1926** — Nowy tor do Wierzchowa. [57](https://archive.org/details/zeitungdesverein1926unse)
+
+**20 VII 1927** — Polscy strażnicy zatrzymują robotnika na spornej drodze. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WADRPGLHJSTWY7SWNHPD74J7LNYMKMIC?issuepage=2)
+
+**13 II 1929** — Pociąg z Wierzchowa staje w zaspie. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6)
 
 **VIII 1932** — Wyrok na robotnika Schirka. [62](https://www.digitale-sammlungen.de/de/view/bsb00011779?page=796)
 
@@ -920,6 +940,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) · PL  
    S. 2: nowy asfalt z Brzeźna do osiedla, 278 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
+   s. 1: list z powiatu człuchowskiego o okręgach wyborczych — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Hallesche Zeitung, 23 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MUTXEGC26UTHIXD3GIEX7BCXZNMIVEY?issuepage=1) · DE  
+   s. 1: pierwsza wiadomość o zatrzymaniu, „Ein neuer Willkürakt der Polen” — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Freiberger Anzeiger und Tageblatt, 26 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WADRPGLHJSTWY7SWNHPD74J7LNYMKMIC?issuepage=2) · DE  
+   s. 2: wyjaśnienie: sporna droga przy granicy. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+112. [Merseburger Tageblatt, 9 V 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UAC5TV2EHCQNC343ILJ7CP2AQPXSZ77?issuepage=1) · DE  
+   s. 1: robotnik z majątku zatrzymany w lesie, konie na polu — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Freiberger Anzeiger und Tageblatt, 9 V 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55PBA4LSBQYNYE4S644NO4LULUPLQWMK?issuepage=5) · DE  
+   s. 5: ta sama wiadomość z datą zdarzenia. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+114. [Vorwärts (Berlin), 14 II 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6) · DE  
+   s. 6: pociąg w zaspie między Firchau a Deutsch-Briesen. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+115. [Haaner Zeitung, 4 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1) · DE  
+   s. 1: pociąg z Niemcami z Rosji jedzie przez Brzeźno — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
