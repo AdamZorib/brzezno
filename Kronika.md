@@ -166,6 +166,8 @@ Kolej przydawała się od razu. W 1897 roku otwarto pomocniczą pocztę, a ro
 
 Kółko rolnicze prowadził Albert Biederstedt, ojciec doktora Augusta. Zimą 1894 roku opowiadał na zebraniu, jak wapno pomaga na groch i koniczynę. Na zebraniu był też [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) i sam mówił o nowych podatkach. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_299_247900) [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) Trzy lata później Biederstedt dostał nagrodę za krowy. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
 
+Biederstedt z Brzeźna, najpewniej właśnie Albert, był też ławnikiem. W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego w Człuchowie. Rozstrzygał on spory o renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim ławnicy: dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Jego zapisano wśród pracodawców, jako właściciela dóbr. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
+
 ### Pies szczeka w nocy
 
 W lutym 1897 roku gospodarz B. usłyszał w nocy, że pies długo szczeka. Myślał, że to złodzieje. Wyszedł na podwórze, potem na drogę. Nikogo nie było. Kiedy wracał, przy bramie stał jakiś człowiek. Gospodarz podszedł, żeby zobaczyć, kto to, i wtedy padł strzał. Trafił go w lewe przedramię. Kto strzelał, nie ustalono. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_040_264015) Miesiąc później ścigano za usiłowanie zabójstwa dwudziestosześcioletniego syna innego gospodarza ze wsi. Możliwe, że chodziło o tę samą sprawę. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064)
@@ -391,6 +393,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — 61 uczniów i jeden nauczyciel. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
 
 **28 VIII 1889** — Gazeta urzędowa: katolicy przechodzą z Debrzna do Chojnic. [29](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=339)
+
+**V 1891** — Biederstedt jest ławnikiem w sądzie do spraw rent. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
 
 **1 X 1895** — Pierwszy pociąg staje na przystanku „Niesewanz”. [37](https://www.digitale-sammlungen.de/de/view/bsb11575921?page=649)
 
@@ -961,6 +965,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [Haaner Zeitung, 4 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1) · DE  
    s. 1: pociąg z Niemcami z Rosji jedzie przez Brzeźno — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich Biederstedt z Brzeźna. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
