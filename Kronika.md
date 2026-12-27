@@ -44,7 +44,7 @@ W 1622 roku do młyna Bonina należały już tylko Brzeźno i Jęczniki. Mły
 
 ### Zima króla
 
-Pod koniec 1656 roku trwała wojna ze Szwecją. W Chojnicach stał Stefan Czarniecki z jazdą. O trzeciej nad ranem szwedzki pułkownik Ascheberg podpalił jedną z wsi w okolicy, w której spał polski pułk. Nazwy wsi książka nie podaje. Czarniecki odszedł za Wisłę. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100)
+Pod koniec 1656 roku trwała wojna ze Szwecją. W Chojnicach stał Stefan Czarniecki z jazdą. O trzeciej nad ranem szwedzki pułkownik Ascheberg podpalił jedną z wsi w okolicy, w której spał polski pułk. Nazwy wsi książka nie podaje. Czarniecki odszedł za Wisłę. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100) Najpewniej tę samą noc opisali też współcześni, Niemcy i Polak, każdy inaczej. Obie wersje są w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#konie1656).
 
 Wtedy do Brzeźna przyjechał król Szwecji, Karol X Gustaw. Stąd kierował oblężeniem Chojnic, aż miasto się poddało. Tak opisuje to niemiecka książka z 1867 roku. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100) Druga, z 1936 roku, dodaje, że król miał tu zimową kwaterę, a jego wojsko „wyssało kraj do cna”. Potem przyszła zaraza. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465) Oba opisy są późne. Starsza książka pisze tylko „Briesen w powiecie człuchowskim”, a były dwa. Druga podaje wprost „Deutsch Briesen”, i to ono leży tuż pod Chojnicami. Szwedzkiego źródła z tamtych lat nie szukaliśmy.
 
