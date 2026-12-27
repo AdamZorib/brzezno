@@ -10,17 +10,21 @@ Brzeźno leży między Człuchowem a Chojnicami, przy linii kolejowej. Do 1945�
 
 29 lutego 1348 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Johannes de Barkenfelde wydał dokument dla „wiernego sołtysa Kunrada z Presina”. Dał mu 55 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan). Pięć było wolnych, dla sołtysa. Od pozostałych gospodarze mieli płacić po czternaście [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec) i dwie kury rocznie. Mieli też pomagać przy budowie nowych umocnień i naprawie starych. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Cztery łany komtur oddał Kościołowi, „na ratunek wszystkich wiernych”. Miał z nich żyć ksiądz, i to mieszkający na miejscu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-22)
+
+Cztery z tych łanów komtur oddał Kościołowi, „na ratunek wszystkich wiernych”. Miał z nich żyć ksiądz, i to mieszkający na miejscu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Wśród świadków byli mistrz rybacki Lycot, Jan z Frankenfortu, który zarządzał robotami w kamieniu, i sędzia Dobislaus. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W starszych książkach dokument ma datę 1344. To błąd: ktoś źle odczytał niewyraźną cyfrę. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [3](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
 ![Dokument sołtysa Kunrada](assets/dokument1348.webp)
 
-55 łanów dla wsi i cztery dla kościoła. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+55 łanów dla wsi, w tym cztery dla kościoła. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Pole za brakujące łany
 
 W 1352 roku okazało się, że ziemi jest mniej, niż zapisano. Brakowało trzech i pół łanu. Zamek też na tym tracił, bo co roku przepadał mu czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-36)
 
 5 kwietnia 1352 roku, w Wielki Czwartek, komtur Ludolf Hake dał wsi w zamian osobne pole. Zaczynało się tam, gdzie stykają się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/). Dalej granica szła do drogi, „którą chodzi się do miasta Chojnice”, potem blisko niej aż do ziemi [Kiełpina](https://adamzorib.github.io/kielpin/), a stamtąd wzdłuż Czarnoszyc z powrotem. Z polem wieś dostała na zawsze las, wodę i pastwisko. Komtur napisał też, po co to robi: chciał, żeby zamek dostawał ze wsi pełny czynsz. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -406,7 +410,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1656/1657** — Król Szwecji kieruje stąd oblężeniem Chojnic. [9](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=100)
 
-**1662** — Zwyczaje sołtysów: Warszawa liczy się za dwa Gdański. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465)
+**1662** — Zwyczaje sołtysów: jedna podróż do Warszawy liczy się za dwie do Gdańska. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465)
 
 **1664** — Zostało czterech gospodarzy z osiemnastu. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -1045,4 +1049,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1348, 1352, 1609 i 1622 oraz opis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1348, 1352, 1609 i 1622 oraz opis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Brzeźna, w: Ziemia Czarne, https://adamzorib.github.io/brzezno/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
