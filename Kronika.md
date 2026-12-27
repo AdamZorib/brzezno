@@ -278,7 +278,7 @@ W czerwcu 1915 roku toruńska gazeta pisała o synu krawca Günthera z Brze�
 
 W 1920 roku Chojnice znalazły się w Polsce, a Brzeźno zostało w Niemczech. Granica przebiegła tuż za wsią. Tutejszy przystanek był ostatni po niemieckiej stronie. [73](https://pl.wikipedia.org/wiki/Brze%C5%BAno_(wie%C5%9B_w_powiecie_cz%C5%82uchowskim)) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-1 maja 1926 roku otwarto nowy odcinek toru. Zaraz za stacją zawracał szerokim łukiem wokół wsi i szedł na południe, do dworca w Wierzchowie. Miał osiem kilometrów, a kolej uprzedziła, że żadnej stacji po drodze nie będzie. [57](https://archive.org/details/zeitungdesverein1926unse) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Dzięki niemu pociągi mogły omijać Chojnice. [58](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
+1 maja 1926 roku otwarto nowy odcinek toru. Zaraz za stacją zawracał szerokim łukiem wokół wsi i szedł na południe, do dworca w Wierzchowie. Miał osiem kilometrów, a kolej uprzedziła, że żadnej stacji po drodze nie będzie. [57](https://archive.org/details/zeitungdesverein1926unse) [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Dzięki niemu pociągi mogły omijać Chojnice. [58](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Ruch na nim ustał jesienią 1939 roku, gdy Chojnice były już w rękach Niemców. [126](https://www.bahnstatistik.de/Direktionen/RBD_Osten.htm)
 
 ![Tor, który skręca przed granicą](assets/mapa1935.webp)
 
@@ -1039,6 +1039,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) · PL  
    S. 10: „Lipowy plac” w Brzeźnie, rozmowa z radną gminy Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Bahnstatistik, dyrekcja kolei Osten](https://www.bahnstatistik.de/Direktionen/RBD_Osten.htm) · DE  
+   Wykaz zamknięć: jesień 1939, Firschau – granica okręgu [– Deutsch Briesen], 7,44 km. — Odczyt 27 XII 2026
 
 ## O opracowaniu
 
