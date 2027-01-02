@@ -832,7 +832,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Pogrzeb żołnierzy w Chojnicach 8 II 1915 r. — Tekst rozpoznany maszynowo · XII 2026
 
 55. [Die Presse (Toruń), VI 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_143_169025) · DE  
-   Syn krawca Günthera z Dt. Briesen: Krzyż Żelazny i stopień porucznika. — Tekst rozpoznany maszynowo · XII 2026
+   Syn krawca Günthera z Dt. Briesen: Krzyż Żelazny i stopień podporucznika. — Tekst rozpoznany maszynowo · XII 2026
 
 56. [Mapa topograficzna 1:25 000, arkusz 2370 Schlochau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
    Wieś wokół stawu, stacja „Bf.”, tor ucięty na granicy, łuk nowej linii na Wierzchowo. — Odczyt ze skanu · XII 2026
