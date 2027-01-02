@@ -168,7 +168,7 @@ W 1897 roku otwarto pomocniczą pocztę, a rolnicy prosili o miejsce do zał
 
 ### Wapno na groch
 
-Kółko rolnicze prowadził Albert Biederstedt, ojciec doktora Augusta. Zimą 1894 roku opowiadał na zebraniu, jak wapno pomaga na groch i koniczynę. Na zebraniu był też [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) i sam mówił o nowych podatkach. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_299_247900) [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) Trzy lata później Biederstedt dostał nagrodę za krowy. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
+Kółko rolnicze prowadził Albert Biederstedt, ojciec doktora Augusta. Zimą 1894 roku opowiadał na zebraniu, jak wapno pomaga na groch i koniczynę. Na zebraniu był też [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) i sam mówił o nowych podatkach. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_299_247900) [30](https://www.digitale-sammlungen.de/de/view/bsb11590330?page=30) Trzy lata później Biederstedt dostał nagrodę za krowy. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) Księga adresowa wydana w 1903 roku podaje, że na 263 hektarach trzymał 70 sztuk bydła, w tym 50 krów. [127](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
 Biederstedt z Brzeźna, najpewniej właśnie Albert, był też ławnikiem. W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego w Człuchowie. Rozstrzygał on spory o renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim ławnicy: dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Jego zapisano wśród pracodawców, jako właściciela dóbr. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
 
@@ -1046,6 +1046,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Bahnstatistik, dyrekcja kolei Osten](https://www.bahnstatistik.de/Direktionen/RBD_Osten.htm) · DE  
    Wykaz zamknięć: jesień 1939, Firschau – granica okręgu [– Deutsch Briesen], 7,44 km. — Odczyt 27 XII 2026
+
+127. [Westpreussisches Güter-Adressbuch, Szczecin 1903, s. 140–141](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) · DE  
+   Majątek Deutsch-Briesen: Albert Biederstedt, 263 ha, zwierzęta. Liczby są na stronie lewej, nazwiska na prawej. Przedmowa jest z listopada 1902 roku, więc liczby nie są młodsze. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
